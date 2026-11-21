@@ -1,0 +1,6347 @@
+{
+ "early_ADX": {
+  "k": 16,
+  "est": -12.60877268384007,
+  "lo": -14.721856827847308,
+  "hi": -10.495688539832834,
+  "se": 0.9913836095295815,
+  "p": 1.9451051619549165e-09,
+  "tau2": 11.31664717130052,
+  "I2": 82.54873384717438,
+  "Q": 85.95364868451831,
+  "Qp": 5.6042457267787425e-12,
+  "pi_lo": -20.130674030874623,
+  "pi_hi": -5.086871336805518,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA": {
+  "k": 12,
+  "est": -8.036797803991975,
+  "lo": -10.540398708016935,
+  "hi": -5.533196899967015,
+  "se": 1.137491042384276,
+  "p": 2.084567343584886e-05,
+  "tau2": 10.061267205947505,
+  "I2": 83.7346283253893,
+  "Q": 67.62833472271868,
+  "Qp": 3.4410615007257106e-10,
+  "pi_lo": -15.545048207634643,
+  "pi_hi": -0.5285474003493071,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 28.88425634407548,
+    "se": 5.458611363675959,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "inter_ADX": {
+  "k": 1,
+  "est": -13.400000000000006,
+  "lo": -17.57221610178572,
+  "hi": -9.227783898214291,
+  "studies": [
+   {
+    "label": "Xu 2023",
+    "n": 70,
+    "m": -13.400000000000006,
+    "sd": 17.809828747071094,
+    "se": 2.128681684584549,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 8,
+    "eq": "not stated in extracted text",
+    "pmid": "38162054"
+   }
+  ],
+  "note": "single study, not pooled (Wald 95% CI)"
+ },
+ "inter_MRA": {
+  "k": 1,
+  "est": -11.699999999999989,
+  "lo": -14.621022471510567,
+  "hi": -8.77897752848941,
+  "studies": [
+   {
+    "label": "Xu 2023",
+    "n": 86,
+    "m": -11.699999999999989,
+    "sd": 13.820636743652589,
+    "se": 1.4903175875053971,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 8,
+    "eq": "not stated in extracted text",
+    "pmid": "38162054"
+   }
+  ],
+  "note": "single study, not pooled (Wald 95% CI)"
+ },
+ "long_ADX": {
+  "k": 10,
+  "est": -12.879458699399864,
+  "lo": -14.98075805047529,
+  "hi": -10.778159348324438,
+  "se": 0.9288918496167594,
+  "p": 2.2292963311464931e-07,
+  "tau2": 3.477248335467581,
+  "I2": 47.81369617042145,
+  "Q": 17.245904269041013,
+  "Qp": 0.04500154073490621,
+  "pi_lo": -17.683529172583196,
+  "pi_hi": -8.075388226216532,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 49.553708236619386,
+    "se": 10.115108336872456,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   }
+  ]
+ },
+ "long_MRA": {
+  "k": 8,
+  "est": -10.126816883011736,
+  "lo": -12.185048994435057,
+  "hi": -8.068584771588416,
+  "se": 0.8704267115745427,
+  "p": 7.823980805939088e-06,
+  "tau2": 2.444243804031899,
+  "I2": 49.17990951576962,
+  "Q": 13.774080158657176,
+  "Qp": 0.05534858413861662,
+  "pi_lo": -14.505275894708607,
+  "pi_hi": -5.748357871314865,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 22.372527796384563,
+    "se": 2.818673559481593,
+    "how": "SD of change imputed (r=0.5)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 21.071307505705477,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 24.370370370370374,
+    "se": 2.8922308558946503,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 18.30737556287083,
+    "se": 2.4913182588073064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "early_ADX_r0.3": {
+  "k": 16,
+  "est": -12.607020574222322,
+  "lo": -14.713694395394514,
+  "hi": -10.50034675305013,
+  "se": 0.9883761150062427,
+  "p": 1.868793730066982e-09,
+  "tau2": 10.605852087190735,
+  "I2": 80.60631405280012,
+  "Q": 77.34476076821151,
+  "Qp": 2.128881890560048e-10,
+  "pi_lo": -19.906464029346935,
+  "pi_hi": -5.307577119097708,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 31.592277537398285,
+    "se": 1.695962318106756,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 25.098804752417994,
+    "se": 3.415514710953642,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 20.463626267111113,
+    "se": 0.9777898850779397,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 23.89979079406345,
+    "se": 2.3664319132398464,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.3)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 23.253687879560093,
+    "se": 2.451153923268703,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 25.07516939125238,
+    "se": 2.5863062463675877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.3)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 26.080073619527994,
+    "se": 5.560290378290426,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 34.46447446284362,
+    "se": 7.3478506442979015,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_r0.3": {
+  "k": 12,
+  "est": -7.9484217171141305,
+  "lo": -10.455189763540458,
+  "hi": -5.441653670687803,
+  "se": 1.1389300081977642,
+  "p": 2.333173158929265e-05,
+  "tau2": 9.784912896365496,
+  "I2": 80.70110956264985,
+  "Q": 56.99809549004499,
+  "Qp": 3.330008941262549e-08,
+  "pi_lo": -15.365840221556258,
+  "pi_hi": -0.5310032126720037,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 15.766483437976904,
+    "se": 0.577251971968993,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 23.47257974744148,
+    "se": 2.5165246972211768,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 20.53777008343408,
+    "se": 1.9493588689617927,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.3)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 23.564344251432075,
+    "se": 3.725849970141041,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 34.09122138705764,
+    "se": 6.442635262900068,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 15.174913508814472,
+    "se": 2.1460568492004115,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 28.23915721122003,
+    "se": 1.9580332557873557,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "long_ADX_r0.3": {
+  "k": 10,
+  "est": -12.924553321499808,
+  "lo": -15.041615953030014,
+  "hi": -10.807490689969601,
+  "se": 0.9358601012988317,
+  "p": 2.3071902223634947e-07,
+  "tau2": 2.669655144155556,
+  "I2": 29.556209468442677,
+  "Q": 12.776143833384706,
+  "Qp": 0.17299987668939976,
+  "pi_lo": -17.266636809377875,
+  "pi_hi": -8.58246983362174,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 24.93579756093637,
+    "se": 1.387464890917753,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 26.450897905364194,
+    "se": 3.599511283699702,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 25.698341268039048,
+    "se": 1.698194191076284,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 30.44010512465422,
+    "se": 6.347200683903034,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 26.279764078088675,
+    "se": 4.442090884771655,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 23.89979079406345,
+    "se": 2.3664319132398464,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 21.836370854729115,
+    "se": 2.892297975796078,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 26.866637053359085,
+    "se": 2.2467010571631985,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 58.58602222373525,
+    "se": 11.958821708958903,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   }
+  ]
+ },
+ "long_MRA_r0.3": {
+  "k": 8,
+  "est": -10.239508173267138,
+  "lo": -12.387814756544476,
+  "hi": -8.0912015899898,
+  "se": 0.9085192211110337,
+  "p": 9.674814653202567e-06,
+  "tau2": 2.2541214210574956,
+  "I2": 40.272238853937594,
+  "Q": 11.719843278373878,
+  "Qp": 0.11015660168991538,
+  "pi_lo": -14.533492402134472,
+  "pi_hi": -5.945523944399804,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 29.495207831513145,
+    "se": 2.0451246964805323,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 23.337394884605263,
+    "se": 3.44091115334549,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 26.416396423433685,
+    "se": 3.3281531176619823,
+    "how": "SD of change imputed (r=0.3)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 24.93190726759587,
+    "se": 2.3664319132398464,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 28.835411090959614,
+    "se": 3.422133698923048,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.3)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 21.658254777336055,
+    "se": 2.9473151624260794,
+    "how": "SD of change imputed (r=0.3)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "early_ADX_r0.7": {
+  "k": 16,
+  "est": -12.647128771470614,
+  "lo": -14.777881431500294,
+  "hi": -10.516376111440934,
+  "se": 0.9996730461992184,
+  "p": 2.092343177910739e-09,
+  "tau2": 12.392929181550883,
+  "I2": 85.42312318324183,
+  "Q": 102.90270123402154,
+  "Qp": 3.666346128907553e-15,
+  "pi_lo": -20.49607386326815,
+  "pi_hi": -4.798183679673076,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 20.682553033897925,
+    "se": 1.1102976208730826,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 16.608130538986018,
+    "se": 2.2600803001139056,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 13.70109484676316,
+    "se": 0.6546636349193721,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 15.646085772486355,
+    "se": 1.5491933384829666,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.7)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 15.227803518564322,
+    "se": 1.6051514293396465,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 17.456009853342778,
+    "se": 1.8004499437640584,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.7)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 17.076093230010198,
+    "se": 3.6406353091933634,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 22.764006677208652,
+    "se": 4.8533025307047835,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_r0.7": {
+  "k": 12,
+  "est": -8.173221830311645,
+  "lo": -10.682731673790776,
+  "hi": -5.6637119868325145,
+  "se": 1.1401757217548194,
+  "p": 1.825067792658115e-05,
+  "tau2": 10.635218798234503,
+  "I2": 87.8266728723594,
+  "Q": 90.36149184739752,
+  "Qp": 1.4162154684283059e-14,
+  "pi_lo": -15.870859347835545,
+  "pi_hi": -0.4755843127877464,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 10.361370565711857,
+    "se": 0.37935672941195353,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 15.426535579967394,
+    "se": 1.6538982164404274,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 15.626899884494042,
+    "se": 1.4832396974191324,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.7)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 15.717126963920602,
+    "se": 2.4850959740018093,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 22.503092086181255,
+    "se": 4.252684670715805,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 10.206958410809754,
+    "se": 1.4434819015145288,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 18.512968427564505,
+    "se": 1.283643402435188,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "long_ADX_r0.7": {
+  "k": 10,
+  "est": -12.801453642270923,
+  "lo": -14.914871272346177,
+  "hi": -10.688036012195669,
+  "se": 0.9342488067721321,
+  "p": 2.4688092776391675e-07,
+  "tau2": 4.769708367828852,
+  "I2": 66.99925142537717,
+  "Q": 27.272108630047526,
+  "Qp": 0.0012608768898844786,
+  "pi_lo": -18.279137826402028,
+  "pi_hi": -7.323769458139818,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 16.442201799029228,
+    "se": 0.9148685807938968,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 17.324260445975753,
+    "se": 2.3575332368734405,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 16.97149333540988,
+    "se": 1.1215078473538438,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 20.73933460841982,
+    "se": 4.324450203808271,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 17.220743305676443,
+    "se": 2.910836894876013,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 15.646085772486355,
+    "se": 1.5491933384829666,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 14.554644053835002,
+    "se": 1.9278096994868799,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 17.592709551268143,
+    "se": 1.4711762796623415,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 38.455402741357425,
+    "se": 7.849676214129261,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   }
+  ]
+ },
+ "long_MRA_r0.7": {
+  "k": 8,
+  "est": -9.966596713915845,
+  "lo": -11.995294079407852,
+  "hi": -7.937899348423838,
+  "se": 0.8579364624741116,
+  "p": 7.902629772770725e-06,
+  "tau2": 3.1455651955451045,
+  "I2": 61.57578389259577,
+  "Q": 18.21767809246503,
+  "Qp": 0.011025547072337164,
+  "pi_lo": -14.787460296401514,
+  "pi_hi": -5.145733131430175,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 19.36322177448584,
+    "se": 1.3425978647324908,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 15.394349612763769,
+    "se": 2.269773020638273,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 17.413615362698238,
+    "se": 2.193909317915874,
+    "how": "SD of change imputed (r=0.7)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 16.321764610482532,
+    "se": 1.5491933384829668,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 18.877207717070227,
+    "se": 2.2403123876534408,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.7)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 14.185908501044269,
+    "se": 1.930457631409368,
+    "how": "SD of change imputed (r=0.7)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "early_ADX_DL": {
+  "k": 16,
+  "est": -12.613400572057724,
+  "lo": -14.581484828924367,
+  "hi": -10.645316315191081,
+  "se": 1.004143072214918,
+  "p": 3.443710817682618e-36,
+  "tau2": 11.695424138364212,
+  "I2": 82.54873384717438,
+  "Q": 85.95364868451831,
+  "Qp": 5.6042457267787425e-12,
+  "pi_lo": -20.25791120816488,
+  "pi_hi": -4.9688899359505685,
+  "method": "DL",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_DL": {
+  "k": 12,
+  "est": -8.088548899704351,
+  "lo": -10.353566775762093,
+  "hi": -5.82353102364661,
+  "se": 1.1556426005395575,
+  "p": 2.574675771736706e-12,
+  "tau2": 11.52097539827461,
+  "I2": 83.7346283253893,
+  "Q": 67.62833472271868,
+  "Qp": 3.4410615007257106e-10,
+  "pi_lo": -16.077750473721757,
+  "pi_hi": -0.09934732568694749,
+  "method": "DL",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 28.88425634407548,
+    "se": 5.458611363675959,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "long_ADX_DL": {
+  "k": 10,
+  "est": -12.880738336382834,
+  "lo": -14.687231320456869,
+  "hi": -11.074245352308798,
+  "se": 0.9216970303145475,
+  "p": 2.2143821986190426e-44,
+  "tau2": 3.3789148571553183,
+  "I2": 47.81369617042145,
+  "Q": 17.245904269041013,
+  "Qp": 0.04500154073490621,
+  "pi_lo": -17.622614216429366,
+  "pi_hi": -8.138862456336302,
+  "method": "DL",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 49.553708236619386,
+    "se": 10.115108336872456,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   }
+  ]
+ },
+ "long_MRA_DL": {
+  "k": 8,
+  "est": -10.100034594592632,
+  "lo": -11.861933968163209,
+  "hi": -8.338135221022055,
+  "se": 0.898944770142826,
+  "p": 2.7314840581949546e-29,
+  "tau2": 2.7731591997388323,
+  "I2": 49.17990951576962,
+  "Q": 13.774080158657176,
+  "Qp": 0.05534858413861662,
+  "pi_lo": -14.730624331927078,
+  "pi_hi": -5.4694448572581855,
+  "method": "DL",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 22.372527796384563,
+    "se": 2.818673559481593,
+    "how": "SD of change imputed (r=0.5)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 21.071307505705477,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 24.370370370370374,
+    "se": 2.8922308558946503,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 18.30737556287083,
+    "se": 2.4913182588073064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "early_ADX_loo": [
+  {
+   "omitted": "Santingamkun 2026",
+   "est": -12.916910449714875,
+   "lo": -15.112871072599477,
+   "hi": -10.720949826830273,
+   "tau2": 11.142971683078587,
+   "I2": 82.36614487027585
+  },
+  {
+   "omitted": "Tomiie 2025",
+   "est": -12.32179565844589,
+   "lo": -14.464900150847093,
+   "hi": -10.178691166044686,
+   "tau2": 10.815676219839592,
+   "I2": 82.91101975111602
+  },
+  {
+   "omitted": "Kobayashi 2020 (JPAS/JRAS)",
+   "est": -12.838619605744384,
+   "lo": -15.104781387195192,
+   "hi": -10.572457824293576,
+   "tau2": 11.956817535735816,
+   "I2": 81.95297381085909
+  },
+  {
+   "omitted": "Kim 2016",
+   "est": -12.383957787308812,
+   "lo": -14.609174020721479,
+   "hi": -10.158741553896146,
+   "tau2": 11.573398278985659,
+   "I2": 82.76313759475038
+  },
+  {
+   "omitted": "Ribstein 2005",
+   "est": -12.492642108495629,
+   "lo": -14.711461925663983,
+   "hi": -10.273822291327274,
+   "tau2": 11.839103571592647,
+   "I2": 83.54718618519111
+  },
+  {
+   "omitted": "Ma 2024",
+   "est": -12.84327577887902,
+   "lo": -15.0989377534739,
+   "hi": -10.58761380428414,
+   "tau2": 11.868580182082413,
+   "I2": 82.71112051834535
+  },
+  {
+   "omitted": "Kramers 2017",
+   "est": -12.42199179837764,
+   "lo": -14.650633524452639,
+   "hi": -10.193350072302641,
+   "tau2": 11.72369053159663,
+   "I2": 83.20034264232889
+  },
+  {
+   "omitted": "Voss 2023",
+   "est": -12.6975706256324,
+   "lo": -14.968989631944801,
+   "hi": -10.426151619319999,
+   "tau2": 12.310077527060754,
+   "I2": 83.68552068399005
+  },
+  {
+   "omitted": "Nakano 2023",
+   "est": -11.922765205932032,
+   "lo": -13.78886184386556,
+   "hi": -10.056668567998505,
+   "tau2": 6.663431589320222,
+   "I2": 67.45897360361856
+  },
+  {
+   "omitted": "Iwakura 2014",
+   "est": -12.59505741072682,
+   "lo": -14.869653981371252,
+   "hi": -10.320460840082388,
+   "tau2": 12.35210853588131,
+   "I2": 83.6835296450074
+  },
+  {
+   "omitted": "Onohara 2019",
+   "est": -12.913707138761117,
+   "lo": -15.085985032626642,
+   "hi": -10.741429244895592,
+   "tau2": 10.99683827492532,
+   "I2": 82.8476518200446
+  },
+  {
+   "omitted": "Queiroz 2024",
+   "est": -12.981287944730362,
+   "lo": -15.084472371998768,
+   "hi": -10.878103517461955,
+   "tau2": 10.149900476887291,
+   "I2": 82.30560179831168
+  },
+  {
+   "omitted": "Hayashida 2026",
+   "est": -12.829734724254623,
+   "lo": -15.08782345437661,
+   "hi": -10.571645994132636,
+   "tau2": 11.932531175568073,
+   "I2": 83.01771130536785
+  },
+  {
+   "omitted": "Turgut 2022",
+   "est": -12.418283671056995,
+   "lo": -14.566989835001594,
+   "hi": -10.269577507112396,
+   "tau2": 11.189332993091838,
+   "I2": 83.32314539875794
+  },
+  {
+   "omitted": "Sechi 2006",
+   "est": -12.604828088576273,
+   "lo": -14.778363618349022,
+   "hi": -10.431292558803523,
+   "tau2": 11.637528311985703,
+   "I2": 83.70930091318816
+  },
+  {
+   "omitted": "Araujo-Castro 2024 (SPAIN-ALDO)",
+   "est": -12.496683068320774,
+   "lo": -14.782559084200493,
+   "hi": -10.210807052441055,
+   "tau2": 12.290915800239983,
+   "I2": 83.11744103274965
+  }
+ ],
+ "early_MRA_loo": [
+  {
+   "omitted": "Kobayashi 2020 (JPAS/JRAS)",
+   "est": -8.551138986799378,
+   "lo": -11.086781024844655,
+   "hi": -6.015496948754101,
+   "tau2": 8.12789842923604,
+   "I2": 66.92544964216293
+  },
+  {
+   "omitted": "Fujimoto 2023",
+   "est": -8.302412036503323,
+   "lo": -11.040555038898356,
+   "hi": -5.564269034108291,
+   "tau2": 11.205316278229414,
+   "I2": 85.21301321717321
+  },
+  {
+   "omitted": "Kramers 2017",
+   "est": -7.642307351211596,
+   "lo": -10.305022965653608,
+   "hi": -4.979591736769585,
+   "tau2": 9.423751089093455,
+   "I2": 80.79443718395135
+  },
+  {
+   "omitted": "Voss 2023",
+   "est": -8.314728874888297,
+   "lo": -11.079399394151391,
+   "hi": -5.550058355625204,
+   "tau2": 11.399889912656214,
+   "I2": 85.20864080520126
+  },
+  {
+   "omitted": "Ribstein 2005",
+   "est": -7.553118583715726,
+   "lo": -9.865750509909482,
+   "hi": -5.24048665752197,
+   "tau2": 8.1598609477227,
+   "I2": 83.20616538389251
+  },
+  {
+   "omitted": "Nakano 2023",
+   "est": -8.06697085862055,
+   "lo": -10.898689523079566,
+   "hi": -5.235252194161534,
+   "tau2": 11.91155516048147,
+   "I2": 83.82340221980202
+  },
+  {
+   "omitted": "Iwakura 2014",
+   "est": -8.29681702240244,
+   "lo": -11.062966567073254,
+   "hi": -5.530667477731626,
+   "tau2": 11.430323428046004,
+   "I2": 85.2052734351915
+  },
+  {
+   "omitted": "Turgut 2022",
+   "est": -7.779888212135481,
+   "lo": -10.420988565356783,
+   "hi": -5.1387878589141796,
+   "tau2": 9.95642270819772,
+   "I2": 84.27014225268326
+  },
+  {
+   "omitted": "Sechi 2006",
+   "est": -7.853434432095693,
+   "lo": -10.450554297337074,
+   "hi": -5.256314566854311,
+   "tau2": 9.95724876894453,
+   "I2": 84.7074748625075
+  },
+  {
+   "omitted": "Matsuda 2025",
+   "est": -7.629200661403155,
+   "lo": -10.258441421535126,
+   "hi": -4.999959901271184,
+   "tau2": 9.22861174393487,
+   "I2": 82.12552563609505
+  },
+  {
+   "omitted": "Sheu 2023 (TAIPAI)",
+   "est": -8.041887316542192,
+   "lo": -10.854638724516017,
+   "hi": -5.229135908568368,
+   "tau2": 11.690989129754113,
+   "I2": 84.4594569318721
+  },
+  {
+   "omitted": "Li 2026 (finerenone)",
+   "est": -8.503911359742453,
+   "lo": -10.971553287126568,
+   "hi": -6.036269432358338,
+   "tau2": 8.644107262311536,
+   "I2": 84.5607697483586
+  }
+ ],
+ "long_ADX_loo": [
+  {
+   "omitted": "Liao 2020 (TAIPAI)",
+   "est": -13.818590725552141,
+   "lo": -15.414737721245082,
+   "hi": -12.2224437298592,
+   "tau2": 0.0,
+   "I2": 9.031682571282397
+  },
+  {
+   "omitted": "Tomiie 2025",
+   "est": -12.742747766718855,
+   "lo": -15.04384583285103,
+   "hi": -10.44164970058668,
+   "tau2": 3.9481709142142813,
+   "I2": 52.70169003844638
+  },
+  {
+   "omitted": "Yang 2021",
+   "est": -12.584970795431602,
+   "lo": -15.026169719743194,
+   "hi": -10.143771871120009,
+   "tau2": 4.122024510007042,
+   "I2": 49.46281790151068
+  },
+  {
+   "omitted": "Yazidi 2026",
+   "est": -13.04798281477386,
+   "lo": -15.214017876921769,
+   "hi": -10.881947752625951,
+   "tau2": 3.4508945034127367,
+   "I2": 49.66701304778139
+  },
+  {
+   "omitted": "Chiou 2009",
+   "est": -13.129860895389983,
+   "lo": -15.30654994332772,
+   "hi": -10.953171847452246,
+   "tau2": 3.3658276440606483,
+   "I2": 48.445709205790166
+  },
+  {
+   "omitted": "Iwakura 2014",
+   "est": -12.479560278114128,
+   "lo": -14.70544214143323,
+   "hi": -10.253678414795028,
+   "tau2": 3.198375995485788,
+   "I2": 45.16852490065545
+  },
+  {
+   "omitted": "Kaga 2015",
+   "est": -12.631738895194404,
+   "lo": -14.939284988860116,
+   "hi": -10.324192801528692,
+   "tau2": 3.8213258616981234,
+   "I2": 50.75594978942766
+  },
+  {
+   "omitted": "Adolf 2016",
+   "est": -13.179862456368316,
+   "lo": -15.498953294019097,
+   "hi": -10.860771618717534,
+   "tau2": 3.662966863519692,
+   "I2": 49.35600635593373
+  },
+  {
+   "omitted": "Araujo-Castro 2024 (SPAIN-ALDO)",
+   "est": -12.576306453463882,
+   "lo": -15.084841794947906,
+   "hi": -10.067771111979859,
+   "tau2": 4.287517383274133,
+   "I2": 46.73963669774313
+  },
+  {
+   "omitted": "Pimenta 2011",
+   "est": -12.865122551109515,
+   "lo": -15.027078304532708,
+   "hi": -10.703166797686322,
+   "tau2": 3.543118547351544,
+   "I2": 53.54273291486186
+  }
+ ],
+ "long_MRA_loo": [
+  {
+   "omitted": "Wu 2023 (TAIPAI)",
+   "est": -10.026488578965058,
+   "lo": -12.511922790325034,
+   "hi": -7.541054367605081,
+   "tau2": 3.296623580766325,
+   "I2": 56.178999159175014
+  },
+  {
+   "omitted": "Yazidi 2026",
+   "est": -9.830870613368784,
+   "lo": -12.081151988216249,
+   "hi": -7.58058923852132,
+   "tau2": 2.628061222470428,
+   "I2": 52.58584633956113
+  },
+  {
+   "omitted": "Park 2017",
+   "est": -10.277165237312927,
+   "lo": -12.517841473471238,
+   "hi": -8.036489001154616,
+   "tau2": 2.5668480988274807,
+   "I2": 53.27763694933911
+  },
+  {
+   "omitted": "Iwakura 2014",
+   "est": -10.084861761567106,
+   "lo": -12.50972254465516,
+   "hi": -7.660000978479053,
+   "tau2": 3.1411649583027113,
+   "I2": 55.92736307923315
+  },
+  {
+   "omitted": "Adolf 2016",
+   "est": -10.185771653628366,
+   "lo": -12.462777339491026,
+   "hi": -7.9087659677657065,
+   "tau2": 2.7416470988330714,
+   "I2": 55.224469156046965
+  },
+  {
+   "omitted": "Araujo-Castro 2024 (SPAIN-ALDO)",
+   "est": -9.33268108596262,
+   "lo": -11.137013742722155,
+   "hi": -7.528348429203083,
+   "tau2": 0.0,
+   "I2": 0.0
+  },
+  {
+   "omitted": "Sconfienza 2026",
+   "est": -10.343205957648305,
+   "lo": -12.81802194646151,
+   "hi": -7.868389968835101,
+   "tau2": 2.8815686140672403,
+   "I2": 45.49820404330664
+  },
+  {
+   "omitted": "Karashima 2016",
+   "est": -10.633198698311398,
+   "lo": -12.636750275581122,
+   "hi": -8.629647121041675,
+   "tau2": 1.5750048147528202,
+   "I2": 33.87846110481
+  }
+ ],
+ "early_ADX_eGFRonly": {
+  "k": 14,
+  "est": -12.485260083138865,
+  "lo": -14.793945647062484,
+  "hi": -10.176574519215245,
+  "se": 1.06865351754532,
+  "p": 2.878656514423773e-08,
+  "tau2": 12.204409977734107,
+  "I2": 84.71935143408228,
+  "Q": 85.0749229911319,
+  "Qp": 1.2126345803844507e-12,
+  "pi_lo": -20.445066129474483,
+  "pi_hi": -4.525454036803247,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_eGFRonly": {
+  "k": 10,
+  "est": -7.368196456991218,
+  "lo": -9.738982906129243,
+  "hi": -4.997410007853194,
+  "se": 1.0480202207548877,
+  "p": 6.115079206427826e-05,
+  "tau2": 8.058948784783684,
+  "I2": 84.28105689319088,
+  "Q": 57.25575783846044,
+  "Qp": 4.514514546854044e-09,
+  "pi_lo": -14.346400888755817,
+  "pi_hi": -0.38999202522662113,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "long_ADX_eGFRonly": {
+  "k": 9,
+  "est": -12.865122551109515,
+  "lo": -15.027078304532708,
+  "hi": -10.703166797686322,
+  "se": 0.9375333376112013,
+  "p": 7.668781640849814e-07,
+  "tau2": 3.543118547351544,
+  "I2": 53.54273291486186,
+  "Q": 17.22012615451336,
+  "Qp": 0.027896822126592932,
+  "pi_lo": -17.837634046093726,
+  "pi_hi": -7.892611056125303,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "long_MRA_eGFRonly": {
+  "k": 8,
+  "est": -10.126816883011736,
+  "lo": -12.185048994435057,
+  "hi": -8.068584771588416,
+  "se": 0.8704267115745427,
+  "p": 7.823980805939088e-06,
+  "tau2": 2.444243804031899,
+  "I2": 49.17990951576962,
+  "Q": 13.774080158657176,
+  "Qp": 0.05534858413861662,
+  "pi_lo": -14.505275894708607,
+  "pi_hi": -5.748357871314865,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 22.372527796384563,
+    "se": 2.818673559481593,
+    "how": "SD of change imputed (r=0.5)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 21.071307505705477,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 24.370370370370374,
+    "se": 2.8922308558946503,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 18.30737556287083,
+    "se": 2.4913182588073064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "early_ADX_2019on": {
+  "k": 11,
+  "est": -11.904901811712284,
+  "lo": -14.810952032625565,
+  "hi": -8.998851590799003,
+  "se": 1.3042500552973544,
+  "p": 3.6447705228089476e-06,
+  "tau2": 14.405479397212986,
+  "I2": 86.97212332230939,
+  "Q": 76.75847912441749,
+  "Qp": 2.161232556573524e-12,
+  "pi_lo": -20.983608899406086,
+  "pi_hi": -2.8261947240184835,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_2019on": {
+  "k": 8,
+  "est": -6.996107997061217,
+  "lo": -9.799039408923495,
+  "hi": -4.193176585198939,
+  "se": 1.1853601729637402,
+  "p": 0.0005982139265649205,
+  "tau2": 7.9914533484899355,
+  "I2": 82.80261507044072,
+  "Q": 40.703862992379925,
+  "Qp": 9.227726358348738e-07,
+  "pi_lo": -14.496813684564898,
+  "pi_hi": 0.5045976904424645,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "long_ADX_2019on": {
+  "k": 5,
+  "est": -12.732965714089705,
+  "lo": -16.18803134787631,
+  "hi": -9.277900080303096,
+  "se": 1.2444206540652891,
+  "p": 0.0005142107226891491,
+  "tau2": 4.052748436068494,
+  "I2": 62.994027823009134,
+  "Q": 10.80906611740651,
+  "Qp": 0.028795762772058184,
+  "pi_lo": -20.264903278313938,
+  "pi_hi": -5.201028149865471,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "long_MRA_2019on": {
+  "k": 4,
+  "est": -11.11530570640507,
+  "lo": -14.463572992382076,
+  "hi": -7.767038420428065,
+  "se": 1.0521048793244336,
+  "p": 0.0018115508487798573,
+  "tau2": 2.254467770972504,
+  "I2": 56.930918139815645,
+  "Q": 6.9655536417956005,
+  "Qp": 0.07300383701177664,
+  "pi_lo": -19.003832505769115,
+  "pi_hi": -3.2267789070410267,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   }
+  ]
+ },
+ "early_ADX_reportedSDonly": {
+  "k": 7,
+  "est": -13.687150292988747,
+  "lo": -17.008576097362937,
+  "hi": -10.365724488614557,
+  "se": 1.3573949559400766,
+  "p": 5.523971821087946e-05,
+  "tau2": 10.724482855483185,
+  "I2": 87.4636178481884,
+  "Q": 47.86069798560628,
+  "Qp": 1.2598139143467128e-08,
+  "pi_lo": -22.79985525814498,
+  "pi_hi": -4.574445327832512,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_reportedSDonly": {
+  "k": 3,
+  "est": -8.589351856864841,
+  "lo": -15.267926273936386,
+  "hi": -1.9107774397932973,
+  "se": 1.5521992678829157,
+  "p": 0.031139505223037874,
+  "tau2": 4.890777515021545,
+  "I2": 68.98941173437369,
+  "Q": 6.449410062358927,
+  "Qp": 0.03976751002190019,
+  "pi_lo": -42.91986192099546,
+  "pi_hi": 25.741158207265773,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   }
+  ]
+ },
+ "long_ADX_reportedSDonly": null,
+ "long_MRA_reportedSDonly": {
+  "k": 2,
+  "est": -10.877867896570331,
+  "lo": -32.76436145351564,
+  "hi": 11.00862566037498,
+  "se": 1.722504399337612,
+  "p": 0.09997826951358717,
+  "tau2": 4.944022635343559,
+  "I2": 83.01666450369302,
+  "Q": 5.888124863443045,
+  "Qp": 0.015243323192819269,
+  "pi_lo": null,
+  "pi_hi": null,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   }
+  ]
+ },
+ "early_ADX_noJPAS": {
+  "k": 15,
+  "est": -12.838619605744384,
+  "lo": -15.104781387195192,
+  "hi": -10.572457824293576,
+  "se": 1.056590752925102,
+  "p": 7.965081933853273e-09,
+  "tau2": 11.956817535735816,
+  "I2": 81.95297381085909,
+  "Q": 77.57510768407897,
+  "Qp": 7.949201949173325e-11,
+  "pi_lo": -20.649839182657395,
+  "pi_hi": -5.027400028831374,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_noJPAS": {
+  "k": 11,
+  "est": -8.551138986799378,
+  "lo": -11.086781024844655,
+  "hi": -6.015496948754101,
+  "se": 1.1380089870902255,
+  "p": 2.0296321269389527e-05,
+  "tau2": 8.12789842923604,
+  "I2": 66.92544964216293,
+  "Q": 30.23472697832303,
+  "Qp": 0.0007840812198389887,
+  "pi_lo": -15.495247749200647,
+  "pi_hi": -1.607030224398108,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 28.88425634407548,
+    "se": 5.458611363675959,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "early_ADX_SPAINALDO_swap_Goi": {
+  "k": 16,
+  "est": -12.427250736226943,
+  "lo": -14.522434525079767,
+  "hi": -10.33206694737412,
+  "se": 0.9829854022195827,
+  "p": 2.1127680550452712e-09,
+  "tau2": 11.061790270325611,
+  "I2": 81.91635332299622,
+  "Q": 82.94787145490334,
+  "Qp": 2.0108255589590065e-11,
+  "pi_lo": -19.865688404972346,
+  "pi_hi": -4.988813067481542,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Goi 2026",
+    "n": 240,
+    "m": -11.813888888888888,
+    "sd": 18.250183570910185,
+    "se": 1.1780442839227225,
+    "how": "Wan 2014 median/IQR conversion",
+    "months": 3,
+    "eq": "MDRD-4",
+    "pmid": "41045519"
+   }
+  ]
+ },
+ "long_ADX_overlap_swap": {
+  "k": 10,
+  "est": -13.103167344666263,
+  "lo": -15.01499241891636,
+  "hi": -11.191342270416165,
+  "se": 0.8451336209926462,
+  "p": 8.462368606470256e-08,
+  "tau2": 1.775563729785574,
+  "I2": 23.57553729895488,
+  "Q": 11.776334019129353,
+  "Qp": 0.22621424585568448,
+  "pi_lo": -16.74184499734781,
+  "pi_hi": -9.464489691984717,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 49.553708236619386,
+    "se": 10.115108336872456,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   },
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 104,
+    "m": -14.799999999999997,
+    "sd": 24.621941434419828,
+    "se": 2.414379996858566,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Park 2017",
+    "n": 206,
+    "m": -10.799999999999997,
+    "sd": 22.143396306799914,
+    "se": 1.542803525549058,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 45.6,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   }
+  ]
+ },
+ "early_ADX_plus_abstracts": {
+  "k": 18,
+  "est": -12.991569857209237,
+  "lo": -14.9723212691696,
+  "hi": -11.010818445248875,
+  "se": 0.9388268021011127,
+  "p": 1.1049336982959688e-10,
+  "tau2": 11.182339389321944,
+  "I2": 81.90615240769202,
+  "Q": 93.95458822824955,
+  "Qp": 1.157594025322018e-12,
+  "pi_lo": -20.35461321003164,
+  "pi_hi": -5.6285265043868336,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Bagordo 2026 (conference abstract)",
+    "n": 34,
+    "m": -20.269999999999996,
+    "sd": 27.83720531950002,
+    "se": 4.774041326615774,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance",
+    "pmid": ""
+   },
+   {
+    "label": "Ren 2020 (abstract only)",
+    "n": 103,
+    "m": -15.299999999999997,
+    "sd": 12.842340129431241,
+    "se": 1.265393372967282,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "not stated in abstract",
+    "pmid": ""
+   }
+  ]
+ },
+ "long_ADX_plus_abstract": {
+  "k": 11,
+  "est": -12.58728112295804,
+  "lo": -14.623070662754731,
+  "hi": -10.551491583161347,
+  "se": 0.9136726546381472,
+  "p": 7.896741874760937e-08,
+  "tau2": 3.729820950924633,
+  "I2": 48.075897762352625,
+  "Q": 19.258878958044917,
+  "Qp": 0.037095093049947445,
+  "pi_lo": -17.420372712322024,
+  "pi_hi": -7.754189533594054,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 49.553708236619386,
+    "se": 10.115108336872456,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   },
+   {
+    "label": "Ujike 2019 (conference abstract)",
+    "n": 65,
+    "m": -8.699999999999996,
+    "sd": 23.286906192107185,
+    "se": 2.88838522894181,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated",
+    "pmid": ""
+   }
+  ]
+ },
+ "early_ADX_vs_MRA_subgroup": {
+  "b": [
+   -12.602666647867304,
+   4.537589828761968
+  ],
+  "se": [
+   0.9761351151643616,
+   1.493357525286062
+  ],
+  "tau2": 10.833214511847427,
+  "F": 9.232575797273842,
+  "pF": 0.005358987943098945,
+  "df": [
+   1,
+   26
+  ]
+ },
+ "long_ADX_vs_MRA_subgroup": {
+  "b": [
+   -12.88603621089428,
+   2.7980874956005826
+  ],
+  "se": [
+   0.8885299285615955,
+   1.273906931027486
+  ],
+  "tau2": 2.9404461235259203,
+  "F": 4.824443007239145,
+  "pF": 0.043141351177935584,
+  "df": [
+   1,
+   16
+  ]
+ },
+ "early_ADX_region_subgroup": {
+  "b": [
+   -12.83695544201324,
+   0.49237320391166733
+  ],
+  "se": [
+   1.3677974651381104,
+   2.062153056659697
+  ],
+  "tau2": 12.284198802574538,
+  "F": 0.057009473040967214,
+  "pF": 0.814746280695889,
+  "df": [
+   1,
+   14
+  ]
+ },
+ "early_ADX_region_EastAsia": {
+  "k": 8,
+  "est": -12.853672407324805,
+  "lo": -16.336491641953547,
+  "hi": -9.370853172696062,
+  "se": 1.4728848493720532,
+  "p": 5.210164072465168e-05,
+  "tau2": 14.635059181541566,
+  "I2": 89.23544532131764,
+  "Q": 65.02823580674905,
+  "Qp": 1.484303631940306e-11,
+  "pi_lo": -22.884354408663157,
+  "pi_hi": -2.8229904059864506,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   }
+  ]
+ },
+ "early_ADX_region_Other": {
+  "k": 8,
+  "est": -12.269155864559401,
+  "lo": -15.505313344018024,
+  "hi": -9.032998385100779,
+  "se": 1.3685715509678902,
+  "p": 4.375363901810465e-05,
+  "tau2": 8.69780394129323,
+  "I2": 66.50627980952049,
+  "Q": 20.89944013442176,
+  "Qp": 0.003921869275492836,
+  "pi_lo": -20.224740286839346,
+  "pi_hi": -4.313571442279456,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   }
+  ]
+ },
+ "early_MRA_region_subgroup": {
+  "b": [
+   -6.603507345332769,
+   -4.210505736910511
+  ],
+  "se": [
+   1.2443961713876597,
+   2.1885177091821664
+  ],
+  "tau2": 8.340745600182972,
+  "F": 3.7014202484748666,
+  "pF": 0.08326930996958365,
+  "df": [
+   1,
+   10
+  ]
+ },
+ "early_MRA_region_EastAsia": {
+  "k": 7,
+  "est": -6.593875719986136,
+  "lo": -9.501180221852469,
+  "hi": -3.6865712181198047,
+  "se": 1.1881525280552796,
+  "p": 0.00144651764585476,
+  "tau2": 7.400957352765359,
+  "I2": 83.29117242257912,
+  "Q": 35.90916222098057,
+  "Qp": 2.870978963766661e-06,
+  "pi_lo": -14.224938651447033,
+  "pi_hi": 1.0371872114747607,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "early_MRA_region_Other": {
+  "k": 5,
+  "est": -10.968971400317294,
+  "lo": -16.430613942846342,
+  "hi": -5.507328857788246,
+  "se": 1.9671350722203316,
+  "p": 0.005069977960900972,
+  "tau2": 11.01999647050312,
+  "I2": 65.23646329202461,
+  "Q": 11.506309135348497,
+  "Qp": 0.021426113826788967,
+  "pi_lo": -23.249098060797003,
+  "pi_hi": 1.3111552601624155,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 28.88425634407548,
+    "se": 5.458611363675959,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   }
+  ]
+ },
+ "long_ADX_region_subgroup": {
+  "b": [
+   -13.170677744415798,
+   0.9168197654491208
+  ],
+  "se": [
+   1.2532685366672198,
+   2.1532882799165654
+  ],
+  "tau2": 4.807609288897992,
+  "F": 0.18128571421739587,
+  "pF": 0.6814939886662555,
+  "df": [
+   1,
+   8
+  ]
+ },
+ "long_ADX_region_EastAsia": {
+  "k": 6,
+  "est": -13.175782184652974,
+  "lo": -16.45679437020496,
+  "hi": -9.894769999100989,
+  "se": 1.2763694740493694,
+  "p": 0.00014675732643356734,
+  "tau2": 5.118351155265862,
+  "I2": 61.304210531348716,
+  "Q": 12.921302468969298,
+  "Qp": 0.024127516742151137,
+  "pi_lo": -20.387846291612675,
+  "pi_hi": -5.963718077693271,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Liao 2020 (TAIPAI)",
+    "n": 323,
+    "m": -9.899999999999991,
+    "sd": 21.120369314952804,
+    "se": 1.1751687843993412,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "32922714"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -14.599999999999994,
+    "sd": 22.358219964925652,
+    "se": 3.0425683594986364,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese MDRD-type",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Yang 2021",
+    "n": 229,
+    "m": -14.448034934497818,
+    "sd": 21.776550805424407,
+    "se": 1.4390349825979714,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "MDRD (175)",
+    "pmid": "34376041"
+   },
+   {
+    "label": "Chiou 2009",
+    "n": 35,
+    "m": -8.0,
+    "sd": 22.216885470290382,
+    "se": 3.7553390564064153,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 51,
+    "eq": "MDRD",
+    "pmid": "19398869"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -16,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Kaga 2015",
+    "n": 57,
+    "m": -15.268421052631574,
+    "sd": 18.556195133150247,
+    "se": 2.457828087787039,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "26296835"
+   }
+  ]
+ },
+ "long_ADX_region_Other": {
+  "k": 4,
+  "est": -12.341068566675661,
+  "lo": -17.563138437485062,
+  "hi": -7.118998695866261,
+  "se": 1.6408980293365434,
+  "p": 0.004871750799095669,
+  "tau2": 3.909526815176007,
+  "I2": 27.232303821068733,
+  "Q": 4.1227085060150666,
+  "Qp": 0.24851505510490443,
+  "pi_lo": -23.396519502024635,
+  "pi_hi": -1.2856176313266872,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Yazidi 2026",
+    "n": 23,
+    "m": -6.599999999999994,
+    "sd": 26.045345073544333,
+    "se": 5.430829866924416,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 143,
+    "m": -10.699999999999989,
+    "sd": 22.708144088764815,
+    "se": 1.8989504056319324,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.2,
+    "sd": 19.19,
+    "se": 1.0563747326387432,
+    "how": "reported SD of change",
+    "months": 32.9,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Pimenta 2011",
+    "n": 24,
+    "m": -14.5,
+    "sd": 49.553708236619386,
+    "se": 10.115108336872456,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 15,
+    "eq": "measured creatinine clearance (mL/min, not BSA-normalised)",
+    "pmid": "21068764"
+   }
+  ]
+ },
+ "long_MRA_region_subgroup": {
+  "b": [
+   -8.840210970707576,
+   -2.2282225433373712
+  ],
+  "se": [
+   1.3159576307897651,
+   1.7119053156550514
+  ],
+  "tau2": 2.1311616592473115,
+  "F": 1.6941725726715384,
+  "pF": 0.24079058216155536,
+  "df": [
+   1,
+   6
+  ]
+ },
+ "long_MRA_region_EastAsia": {
+  "k": 4,
+  "est": -9.008290374638765,
+  "lo": -12.417984807857025,
+  "hi": -5.598595941420505,
+  "se": 1.0714067437861434,
+  "p": 0.003529565042089417,
+  "tau2": 0.0,
+  "I2": 0.0,
+  "Q": 2.8903116455774294,
+  "Qp": 0.4088479641729249,
+  "pi_lo": -13.618181525462198,
+  "pi_hi": -4.398399223815333,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 22.372527796384563,
+    "se": 2.818673559481593,
+    "how": "SD of change imputed (r=0.5)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 21.071307505705477,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 18.30737556287083,
+    "se": 2.4913182588073064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ]
+ },
+ "long_MRA_region_Other": {
+  "k": 4,
+  "est": -11.051996374429189,
+  "lo": -14.878974856005826,
+  "hi": -7.225017892852553,
+  "se": 1.2025272744501088,
+  "p": 0.002724123502065294,
+  "tau2": 2.904098296563824,
+  "I2": 58.53910945940643,
+  "Q": 7.235734594419185,
+  "Qp": 0.06475184084480978,
+  "pi_lo": -20.026065632338096,
+  "pi_hi": -2.0779271165202804,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 24.370370370370374,
+    "se": 2.8922308558946503,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "n": 328,
+    "m": -9.048780487804878,
+    "sd": 21.186965838553235,
+    "se": 1.169854485223537,
+    "how": "reported SD of change",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "41521906"
+   }
+  ]
+ },
+ "early_MRA_agent_subgroup": {
+  "b": [
+   -4.038939772797032,
+   -4.748260582469724
+  ],
+  "se": [
+   2.514329295497921,
+   2.7610315722650083
+  ],
+  "tau2": 8.600344303311363,
+  "F": 2.9575108328457493,
+  "pF": 0.11622071732812746,
+  "df": [
+   1,
+   10
+  ]
+ },
+ "early_ADX_metareg_baseline": {
+  "k": 8,
+  "b": [
+   -11.290613129510696,
+   -0.12803731380807376
+  ],
+  "se": [
+   1.4752551921095973,
+   0.11928647190806368
+  ],
+  "tau2": 10.046545297615321,
+  "F": 1.1521014434250896,
+  "pF": 0.324369833179016,
+  "df": [
+   1,
+   6
+  ]
+ },
+ "early_MRA_metareg_baseline": {
+  "k": 7,
+  "b": [
+   -7.245308551240473,
+   -0.18751909298720493
+  ],
+  "se": [
+   1.4530779560006664,
+   0.14745026328196006
+  ],
+  "tau2": 8.711142346154883,
+  "F": 1.6173346189749291,
+  "pF": 0.2594048443407838,
+  "df": [
+   1,
+   5
+  ]
+ },
+ "long_ADX_metareg_baseline": {
+  "k": 9,
+  "b": [
+   -13.00351414533407,
+   0.10858046727114627
+  ],
+  "se": [
+   1.1461698983084363,
+   0.13144211065722144
+  ],
+  "tau2": 3.3038467594045984,
+  "F": 0.6823926871564344,
+  "pF": 0.4360108482468256,
+  "df": [
+   1,
+   7
+  ]
+ },
+ "long_MRA_metareg_baseline": {
+  "k": 6,
+  "b": [
+   -9.146963953626756,
+   -0.07287451207873669
+  ],
+  "se": [
+   1.3885684156880556,
+   0.17840159192018978
+  ],
+  "tau2": 0.8791143658352711,
+  "F": 0.16686062627991496,
+  "pF": 0.7038391782738889,
+  "df": [
+   1,
+   4
+  ]
+ },
+ "egger_early_ADX": {
+  "slope_se": -0.8615210366629574,
+  "t": -0.5918303504358784,
+  "p": 0.56340003750407,
+  "k": 16
+ },
+ "egger_early_MRA": {
+  "slope_se": -2.9692833769547695,
+  "t": -3.3807363051132655,
+  "p": 0.0069939413544097785,
+  "k": 12
+ },
+ "egger_long_ADX": {
+  "slope_se": 0.2278148418409886,
+  "t": 0.23895109094237005,
+  "p": 0.8171511282911704,
+  "k": 10
+ },
+ "early_all": {
+  "k": 28,
+  "est": -10.756583665204944,
+  "lo": -12.523724614932737,
+  "hi": -8.989442715477152,
+  "se": 0.8612509344870993,
+  "p": 9.88720632385743e-13,
+  "tau2": 16.022146006580797,
+  "I2": 91.1994038750535,
+  "Q": 306.7973989110216,
+  "Qp": 3.2068153724550706e-49,
+  "pi_lo": -19.172690137474348,
+  "pi_hi": -2.340477192935543,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Santingamkun 2026",
+    "n": 347,
+    "m": -8.700000000000003,
+    "sd": 26.70056179184251,
+    "se": 1.433361257909964,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "not stated in extracted text",
+    "pmid": "42164681"
+   },
+   {
+    "label": "Tomiie 2025",
+    "n": 54,
+    "m": -17.999999999999993,
+    "sd": 21.281212371479214,
+    "se": 2.8960061898849334,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese MDRD-type (194 x Cr^-1.094 x age^-0.287)",
+    "pmid": "39896221"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 438,
+    "m": -10.099999999999994,
+    "sd": 17.41378764083219,
+    "se": 0.8320629586295064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Kim 2016",
+    "n": 136,
+    "m": -15.6,
+    "sd": 18.57,
+    "se": 1.5923643630481945,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "MDRD (175)",
+    "pmid": "27399066"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 25,
+    "m": -15,
+    "sd": 15.0,
+    "se": 3.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Ma 2024",
+    "n": 210,
+    "m": -9.918095238095239,
+    "sd": 16.059271381711575,
+    "se": 1.108195008865146,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "CKD-EPI",
+    "pmid": "39574955"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 67,
+    "m": -15.4,
+    "sd": 16.3,
+    "se": 1.9913619430077751,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 85,
+    "m": -11.5,
+    "sd": 18.5,
+    "se": 2.0066067348225696,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 53,
+    "m": -19.31132075471698,
+    "sd": 8.339910080159012,
+    "se": 1.145574751891998,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 102,
+    "m": -13,
+    "sd": 20.199009876724155,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Onohara 2019",
+    "n": 90,
+    "m": -8.0,
+    "sd": 19.654770413311876,
+    "se": 2.0717947131251524,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "30384394"
+   },
+   {
+    "label": "Queiroz 2024",
+    "n": 94,
+    "m": -6.5,
+    "sd": 21.604124606194997,
+    "se": 2.2282953125651908,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "MDRD",
+    "pmid": "38040032"
+   },
+   {
+    "label": "Hayashida 2026",
+    "n": 103,
+    "m": -10.02,
+    "sd": 12.62,
+    "se": 1.2434855490433379,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": ""
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 22,
+    "m": -18.870000000000005,
+    "sd": 22.04272215494266,
+    "se": 4.69952415386146,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 22,
+    "m": -13,
+    "sd": 29.206163733020468,
+    "se": 6.226775029879213,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 330,
+    "m": -14.1,
+    "sd": 20.65,
+    "se": 1.1367450874929672,
+    "how": "reported SD of change",
+    "months": 2.5,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "n": 746,
+    "m": -3.700000000000003,
+    "sd": 13.34053971921676,
+    "se": 0.48843186182528325,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "CKD-EPI with Japanese coefficient",
+    "pmid": "32775828"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "n": 87,
+    "m": -5.599999999999994,
+    "sd": 19.861268841642516,
+    "se": 2.129351528290827,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 2.1,
+    "eq": "Japanese equation",
+    "pmid": "36704237"
+   },
+   {
+    "label": "Kramers 2017",
+    "n": 56,
+    "m": -11.4,
+    "sd": 11.2,
+    "se": 1.4966629547095764,
+    "how": "reported SD of change",
+    "months": 6,
+    "eq": "CKD-EPI 2009",
+    "pmid": "27659389"
+   },
+   {
+    "label": "Voss 2023",
+    "n": 53,
+    "m": -5.9,
+    "sd": 11.5,
+    "se": 1.579646485409924,
+    "how": "reported SD of change",
+    "months": 4.5,
+    "eq": "CKD-EPI",
+    "pmid": "36263597"
+   },
+   {
+    "label": "Ribstein 2005",
+    "n": 17,
+    "m": -17,
+    "sd": 16.492422502470642,
+    "se": 4.0,
+    "how": "SD = SE x sqrt(n)",
+    "months": 6,
+    "eq": "measured GFR (99mTc-DTPA clearance)",
+    "pmid": "15800124"
+   },
+   {
+    "label": "Nakano 2023",
+    "n": 54,
+    "m": -8.4,
+    "sd": 8.730125677195183,
+    "se": 1.1880196277498691,
+    "how": "reported SD of change",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "36367014"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -6,
+    "sd": 18.248287590894655,
+    "se": 1.732050807568877,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 1,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Turgut 2022",
+    "n": 40,
+    "m": -12.010000000000005,
+    "sd": 20.028809250676886,
+    "se": 3.1668328026594645,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 3,
+    "eq": "CKD-EPI 2009",
+    "pmid": ""
+   },
+   {
+    "label": "Sechi 2006",
+    "n": 28,
+    "m": -13.821428571428571,
+    "sd": 28.88425634407548,
+    "se": 5.458611363675959,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "measured creatinine clearance (24-h, BSA-normalised)",
+    "pmid": "16772627"
+   },
+   {
+    "label": "Matsuda 2025",
+    "n": 50,
+    "m": -11.800000000000004,
+    "sd": 12.93174388858672,
+    "se": 1.8288247592374725,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 4,
+    "eq": "Japanese equation",
+    "pmid": "39543416"
+   },
+   {
+    "label": "Sheu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -8.600000000000009,
+    "sd": 23.876557540818148,
+    "se": 1.6555413941343502,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 6,
+    "eq": "MDRD",
+    "pmid": "37334546"
+   },
+   {
+    "label": "Li 2026 (finerenone)",
+    "n": 55,
+    "m": -2.61,
+    "sd": 13.719967201126977,
+    "se": 1.85,
+    "how": "SD = SE x sqrt(n)",
+    "months": 3,
+    "eq": "as reported",
+    "pmid": "41568520"
+   }
+  ]
+ },
+ "egger_early_all": {
+  "slope_se": -3.117193158190935,
+  "t": -2.8164557633076734,
+  "p": 0.009145186192457702,
+  "k": 28
+ },
+ "comp_early_ADXminusMRA": {
+  "k": 7,
+  "est": -6.923128708314493,
+  "lo": -9.714127991785887,
+  "hi": -4.132129424843098,
+  "se": 1.1406210984533038,
+  "p": 0.0009078087571717853,
+  "tau2": 3.1317567775293655,
+  "I2": 30.609711768118782,
+  "Q": 8.64674315799039,
+  "Qp": 0.19444120641505663,
+  "pi_lo": -12.335270841014424,
+  "pi_hi": -1.5109865756145613,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Kobayashi 2020 (JPAS/JRAS)",
+    "m": -6.3999999999999915,
+    "v": 0.9308944507694003,
+    "nA": 438,
+    "nM": 746
+   },
+   {
+    "label": "Kramers 2017",
+    "m": -4.0,
+    "v": 6.205522388059701,
+    "nA": 67,
+    "nM": 56
+   },
+   {
+    "label": "Voss 2023",
+    "m": -5.6,
+    "v": 6.521753607103219,
+    "nA": 85,
+    "nM": 53
+   },
+   {
+    "label": "Nakano 2023",
+    "m": -10.91132075471698,
+    "v": 2.7237321480913512,
+    "nA": 53,
+    "nM": 54
+   },
+   {
+    "label": "Iwakura 2014",
+    "m": -7,
+    "v": 6.999999999999998,
+    "nA": 102,
+    "nM": 111
+   },
+   {
+    "label": "Turgut 2022",
+    "m": -6.859999999999999,
+    "v": 32.11435727272727,
+    "nA": 22,
+    "nM": 40
+   },
+   {
+    "label": "Sechi 2006",
+    "m": 0.8214285714285712,
+    "v": 68.56916529237958,
+    "nA": 22,
+    "nM": 28
+   }
+  ]
+ },
+ "comp_long_ADXminusMRA": {
+  "k": 7,
+  "est": -2.1719991365736666,
+  "lo": -4.504600672688108,
+  "hi": 0.16060239954077415,
+  "se": 0.9532838442966183,
+  "p": 0.06293441166067792,
+  "tau2": 0.0,
+  "I2": 0.0,
+  "Q": 4.6675700476164215,
+  "Qp": 0.5870999056719548,
+  "pi_lo": -4.622493270928111,
+  "pi_hi": 0.2784949977807769,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI; unilateral PA, ADX vs MRA)",
+    "m": -4.0,
+    "v": 13.259711538461538,
+    "nA": 104,
+    "nM": 104
+   },
+   {
+    "label": "Yazidi 2026",
+    "m": 7.200000000000003,
+    "v": 37.989782608695656,
+    "nA": 23,
+    "nM": 46
+   },
+   {
+    "label": "Park 2017 (SNUH)",
+    "m": -2.6999999999999886,
+    "v": 10.325163353367236,
+    "nA": 206,
+    "nM": 63
+   },
+   {
+    "label": "Iwakura 2014",
+    "m": -6,
+    "v": 7.999999999999999,
+    "nA": 102,
+    "nM": 111
+   },
+   {
+    "label": "Adolf 2016",
+    "m": -1.666666666666643,
+    "v": 11.971011966838782,
+    "nA": 143,
+    "nM": 71
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "m": -1.6999999999999993,
+    "v": 1.7702389047336107,
+    "nA": 330,
+    "nM": 459
+   },
+   {
+    "label": "Cohen 2023 (CKD; adjusted)",
+    "m": -1.3,
+    "v": 7.788655768429821,
+    "nA": 158,
+    "nM": 81
+   }
+  ]
+ },
+ "comp_long_ADXminusMRA_noCohen": {
+  "k": 6,
+  "est": -2.2871793917552,
+  "lo": -4.8944954539555106,
+  "hi": 0.3201366704451103,
+  "se": 1.014290238130039,
+  "p": 0.07381687716069948,
+  "tau2": 0.0,
+  "I2": 0.0,
+  "Q": 4.5570478210798395,
+  "Qp": 0.4722871090923385,
+  "pi_lo": -5.103300558661251,
+  "pi_hi": 0.5289417751508512,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI; unilateral PA, ADX vs MRA)",
+    "m": -4.0,
+    "v": 13.259711538461538,
+    "nA": 104,
+    "nM": 104
+   },
+   {
+    "label": "Yazidi 2026",
+    "m": 7.200000000000003,
+    "v": 37.989782608695656,
+    "nA": 23,
+    "nM": 46
+   },
+   {
+    "label": "Park 2017 (SNUH)",
+    "m": -2.6999999999999886,
+    "v": 10.325163353367236,
+    "nA": 206,
+    "nM": 63
+   },
+   {
+    "label": "Iwakura 2014",
+    "m": -6,
+    "v": 7.999999999999999,
+    "nA": 102,
+    "nM": 111
+   },
+   {
+    "label": "Adolf 2016",
+    "m": -1.666666666666643,
+    "v": 11.971011966838782,
+    "nA": 143,
+    "nM": 71
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "m": -1.6999999999999993,
+    "v": 1.7702389047336107,
+    "nA": 330,
+    "nM": 459
+   }
+  ]
+ },
+ "comp_inter_Xu": {
+  "label": "Xu 2023",
+  "m": -1.700000000000017,
+  "v": 6.752332225913621,
+  "nA": 70,
+  "nM": 86,
+  "lo": -6.793109018965718,
+  "hi": 3.393109018965684
+ },
+ "RCT_Hu2025_finerenone_minus_spironolactone": {
+  "est": 3.9,
+  "lo": -3.6,
+  "hi": 10.8,
+  "n": 59
+ },
+ "PA_vs_EH_FernandezArgueso": {
+  "est": -14.8,
+  "lo": -22.0,
+  "hi": -7.6,
+  "n": 100
+ },
+ "hyperK_ADX": {
+  "k": 8,
+  "est": -1.8674576619844703,
+  "lo": -2.361060263449298,
+  "hi": -1.3738550605196425,
+  "se": 0.20874462449259862,
+  "p": 4.435473604554507e-05,
+  "tau2": 0.26872499576254405,
+  "I2": 77.99153060747315,
+  "Q": 31.805937410517544,
+  "Qp": 4.4121940973055523e-05,
+  "pi_lo": -3.2348836817431037,
+  "pi_hi": -0.5000316422258371,
+  "method": "REML+HK",
+  "est_p": 0.133836166384715,
+  "lo_p": 0.08619064956813119,
+  "hi_p": 0.20199771739834269,
+  "pi_lo_p": 0.03787388618615806,
+  "pi_hi_p": 0.3775332327864257,
+  "studies": [
+   {
+    "label": "Shariq 2018",
+    "ev": 12,
+    "n": 192,
+    "p": 0.0625,
+    "definition": ">=5.2 mmol/L"
+   },
+   {
+    "label": "Park 2015",
+    "ev": 13,
+    "n": 124,
+    "p": 0.10483870967741936,
+    "definition": ">5.5 mmol/L"
+   },
+   {
+    "label": "Chiang 2013",
+    "ev": 16,
+    "n": 55,
+    "p": 0.2909090909090909,
+    "definition": ">5.0 mmol/L"
+   },
+   {
+    "label": "Fischer 2012",
+    "ev": 18,
+    "n": 110,
+    "p": 0.16363636363636364,
+    "definition": "as defined by authors"
+   },
+   {
+    "label": "Voss 2023",
+    "ev": 18,
+    "n": 85,
+    "p": 0.21176470588235294,
+    "definition": "p-potassium >4.5 mmol/L without supplements"
+   },
+   {
+    "label": "Wada 2017 ADX",
+    "ev": 14,
+    "n": 142,
+    "p": 0.09859154929577464,
+    "definition": ">5.0 mEq/L"
+   },
+   {
+    "label": "Zhang 2022",
+    "ev": 13,
+    "n": 82,
+    "p": 0.15853658536585366,
+    "definition": ">5.0 mmol/L at postoperative weeks 2-4"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO) hyperK",
+    "ev": 26,
+    "n": 294,
+    "p": 0.08843537414965986,
+    "definition": "as defined by authors, immediate postoperative period"
+   }
+  ]
+ },
+ "incCKD_ADX": {
+  "k": 5,
+  "est": -0.7974242032131221,
+  "lo": -1.1623966867640827,
+  "hi": -0.4324517196621616,
+  "se": 0.1314531603263807,
+  "p": 0.0037293007012203904,
+  "tau2": 0.006507023226229474,
+  "I2": 14.915690331385381,
+  "Q": 4.701219314793942,
+  "Qp": 0.31935008243687396,
+  "pi_lo": -1.288253553938598,
+  "pi_hi": -0.30659485248764634,
+  "method": "REML+HK",
+  "est_p": 0.3105767762264598,
+  "lo_p": 0.23823206747953118,
+  "hi_p": 0.3935410357711849,
+  "pi_lo_p": 0.21614856162807647,
+  "pi_hi_p": 0.4239461136051297,
+  "studies": [
+   {
+    "label": "Kim 2016 (incident CKD)",
+    "ev": 29,
+    "n": 89,
+    "p": 0.3258426966292135,
+    "definition": "eGFR<60 within 6 months among baseline >=60"
+   },
+   {
+    "label": "Tanase-Nakao 2014",
+    "ev": 17,
+    "n": 45,
+    "p": 0.37777777777777777,
+    "definition": "eGFR<60 after surgery (baseline <60 excluded)"
+   },
+   {
+    "label": "Utsumi 2013",
+    "ev": 24,
+    "n": 66,
+    "p": 0.36363636363636365,
+    "definition": "postoperative CKD among 66 without pre-existing CKD"
+   },
+   {
+    "label": "Kim 2018 (incident CKD)",
+    "ev": 16,
+    "n": 68,
+    "p": 0.23529411764705882,
+    "definition": "eGFR<60 and >25% decline at 6 months among baseline >=60"
+   },
+   {
+    "label": "Yoon 2021 (incident CKD)",
+    "ev": 15,
+    "n": 60,
+    "p": 0.25,
+    "definition": "eGFR<60 at 6 months among patients without preoperative CKD"
+   }
+  ]
+ },
+ "meta": {
+  "r_default": 0.5,
+  "software": "Python 3.12.16, numpy 2.5.5; code/meta.py (validated against metafor dat.bcg REML: est -0.7145, tau2 0.3133)"
+ },
+ "petpeese_early_MRA": {
+  "PET": {
+   "est": -2.6170332570397874,
+   "lo": -5.1001922438652265,
+   "hi": -0.13387427021434872,
+   "p": 0.04076111928787451
+  },
+  "PEESE": {
+   "est": -4.635223555513233,
+   "lo": -6.572269529470296,
+   "hi": -2.698177581556169,
+   "p": 0.00033211175158326834
+  }
+ },
+ "petpeese_early_ADX": {
+  "PET": {
+   "est": -11.039441833262636,
+   "lo": -15.82553067481306,
+   "hi": -6.253352991712212,
+   "p": 0.00021460369128682924
+  },
+  "PEESE": {
+   "est": -11.87457065088263,
+   "lo": -14.358621910054275,
+   "hi": -9.390519391710985,
+   "p": 6.850838301086342e-08
+  }
+ }
+}

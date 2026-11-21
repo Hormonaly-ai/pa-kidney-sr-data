@@ -1,0 +1,115 @@
+record_id,first_author,year,cohort,decision,note
+PMID:43001732,Brown,2026,ASI-in-PA (baxdrostat extension),Included: narrative synthesis only,ASI-in-PA (baxdrostat extension); creatinine after withdrawal shown in figure only
+PMID:42965771,Zhang,2026,Chongqing,Included: narrative synthesis only,Chongqing; medians and figure trajectories only
+PMID:42709556,Kishimoto,2026,ADX vs esaxerenone,Included: narrative synthesis only,ADX vs esaxerenone; creatinine medians only
+PMID:42466949,Chow,2026,Australia endocrine hypertension service (Chow),Included: narrative synthesis only,medians; mixed treatments
+PMID:42238439,Tsai,2026,Taiwan NHIRD resistant HTN,Included: narrative synthesis only,preprint version (medRxiv) in PMC; renal outcome HR ADX vs MRA
+PMID:42164681,Santingamkun,2026,"King Chulalongkorn Memorial Hospital, Thailand",Included: quantitative synthesis,
+PMID:42126723,Kidoguchi,2026,eGFR change by MRA responder status in figures only,Included: narrative synthesis only,eGFR change by MRA responder status in figures only
+PMID:41841272,Yazidi,2026,"La Rabta University Hospital, Tunis",Included: quantitative synthesis,
+PMID:41568520,Li,2026,"Multicentre, China (Nanjing-led)",Included: quantitative synthesis,"finerenone single-arm trial, early MRA"
+PMID:41521906,Sconfienza,2026,"Torino ESH centre, Italy",Included: quantitative synthesis,"spironolactone dose groups, long-term MRA"
+PMID:41335193,Fang,2026,Changhua Christian Hospital,Included: narrative synthesis only,CKD aHR vs matched controls
+PMID:41046237,Stahl,2026,Univ Pittsburgh,Included: narrative synthesis only,medians of % change only
+PMID:41045519,Goi,2026,"Hospital Universitario Ramon y Cajal, Madrid (SPAIN-ALDO centre)",Included: sensitivity analysis only,Ramon y Cajal (SPAIN-ALDO centre); early ADX pool uses SPAIN-ALDO 2024; Goi used in overlap sensitivity
+PMID:40951442,Yoshida,2025,Oita Univ,Included: narrative synthesis only,medians; sequential MRA then ADX
+PMID:40658651,Turcu,2025,ASI-in-PA (baxdrostat phase 2a),Included: narrative synthesis only,ASI-in-PA (baxdrostat phase 2a); eGFR per patient in figure only; 3/14 drug-related eGFR decrease
+PMID:40394919,Kishimoto,2025,esaxerenone in IHA,Included: narrative synthesis only,esaxerenone in IHA; creatinine only
+PMID:39896221,Tomiie,2025,"Fujita Health University, Japan",Included: quantitative synthesis,
+PMID:39804908,Hu,2025,"Chongqing, China",Included: quantitative synthesis,pilot RCT finerenone vs spironolactone; between-agent difference (RCT stratum)
+PMID:39574955,Ma,2024,"Ruijin Hospital, Shanghai",Included: quantitative synthesis,
+PMID:39543416,Matsuda,2025,"Oita University Hospital, Japan",Included: quantitative synthesis,early MRA
+PMID:39396977,Fang,2024,TAIPAI,Excluded: overlapping cohort,TAIPAI; overlaps Liao 2020 for ADX >=12 months
+PMID:39051487,Araujo-Castro,2024,SPAIN-ALDO registry (36 Spanish centres),Included: quantitative synthesis,"SPAIN-ALDO (largest Spanish report): early and long-term ADX and MRA, hyperkalaemia"
+PMID:38618204,Mulatero,2024,Dexfadrostat phase 2 (NCT04007406),Included: narrative synthesis only,ASI-in-PA (dexfadrostat); potassium only; eGFR change not reported
+PMID:38225508,Parra Ramírez,2024,SPAIN-ALDO,Excluded: overlapping cohort,SPAIN-ALDO
+PMID:38162054,Xu,2023,"West China Hospital, Sichuan University",Included: quantitative synthesis,
+PMID:38087188,Watanabe,2024,Tokyo Women's,Included: narrative synthesis only,Tokyo Women's; overlaps Onohara 2019; % decline only
+PMID:38051943,Chen,2024,TAIPAI,Included: narrative synthesis only,dip-to-outcome (TAIPAI; % dip only)
+PMID:38040032,Queiroz,2024,"Hospital das Clinicas, Sao Paulo",Included: quantitative synthesis,early ADX (SE converted to SD)
+PMID:37717115,Yoshida,2024,Oita esaxerenone,Excluded: overlapping cohort,Oita esaxerenone; overlaps Matsuda 2025 (larger)
+PMID:37593884,Cohen,2023,"Multicentre US (Penn and partners), PA with CKD",Included: quantitative synthesis,adjusted ADX vs medical difference
+PMID:37449450,Katsuragawa,2023,JPAS/JRAS,Included: narrative synthesis only,JPAS; eGFR slope by renin status
+PMID:37423737,Wada,2023,Sapporo,Excluded: overlapping cohort,Sapporo; overlaps Wada 2017
+PMID:37334546,Sheu,2023,"NTUH/TAIPAI, Taiwan",Included: quantitative synthesis,early MRA (6 months; NTUH/TAIPAI); dip-to-outcome narrative
+PMID:36789834,Wu,2023,"TAIPAI registry, Taiwan",Included: quantitative synthesis,TAIPAI: MRA arms and within-study ADX vs MRA only
+PMID:36704237,Fujimoto,2023,"Chiba University, Japan",Included: quantitative synthesis,
+PMID:36367014,Nakano,2023,"Single centre, Tokyo (Nakano 2023)",Included: quantitative synthesis,subgroups combined to full ADX and MRA cohorts (1 month)
+PMID:36263597,Voss,2023,"Rigshospitalet, Copenhagen",Included: quantitative synthesis,early ADX and MRA; hyperkalaemia
+PMID:36229529,Yoshida,2023,Oita,Included: narrative synthesis only,Oita; medians only
+PMID:35474521,Lu,2022,NTUH/TAIPAI,Excluded: overlapping cohort,NTUH/TAIPAI
+PMID:35275344,Araujo-Castro,2022,SPAIN-ALDO subset,Excluded: overlapping cohort,SPAIN-ALDO subset; overlaps Araujo-Castro 2024
+PMID:34743353,Zhang,2022,"Tertiary referral centres, Victoria, Australia",Included: quantitative synthesis,hyperkalaemia (13/82 from full text)
+PMID:34462544,Haze,2022,JPAS/JRAS,Included: narrative synthesis only,JPAS; slope by achieved BP
+PMID:34387032,Yoon,2021,"Chonnam National University Hwasun Hospital, Korea",Included: quantitative synthesis,incident CKD (PMC full text; misclassified as not retrieved in v1)
+PMID:34376041,Yang,2021,"Seoul National University Hospital, Korea",Included: quantitative synthesis,SNUH report chosen for single-arm ADX >=12 months (largest)
+PMID:33797699,Fernández-Argüeso,2021,"Hospital Universitario Ramon y Cajal, Madrid",Included: quantitative synthesis,preprint full text used (published version paywalled)
+PMID:33767283,Nakamaru,2021,JPAS/JRAS,Included: narrative synthesis only,JPAS; percentage change only
+PMID:33356395,Nakamaru,2021,JPAS/JRAS,Included: narrative synthesis only,JPAS; slope by sex
+PMID:33299114,Wang,2021,medians,Included: narrative synthesis only,medians; microalbuminuria
+PMID:33199881,Satoh,2021,Esaxerenone phase 3 (Japan),Included: narrative synthesis only,esaxerenone; SD only in figure
+PMID:32922714,Liao,2020,"TAIPAI registry, Taiwan",Included: quantitative synthesis,TAIPAI report chosen for single-arm ADX >=12 months (largest)
+PMID:32835357,Chan,2020,TAIPAI,Excluded: overlapping cohort,TAIPAI
+PMID:32775828,Kobayashi,2020,"JPAS/JRAS registry, Japan",Included: quantitative synthesis,JPAS/JRAS report chosen for early ADX and MRA (largest with complete 6-month data)
+PMID:32452518,Torresan,2020,albuminuria only,Included: narrative synthesis only,albuminuria only
+PMID:32157752,Nakamura,2020,Tokyo Medical and Dental,Included: narrative synthesis only,Tokyo Medical and Dental; slopes; overlaps Nakano 2023
+PMID:32068902,Takamatsu,2020,dispersion not interpretable (figure values),Included: narrative synthesis only,dispersion not interpretable (figure values)
+PMID:31327258,Kobayashi,2019,JPAS/JRAS,Included: narrative synthesis only,JPAS; dip vs long-term slope
+PMID:31145370,Katabami,2019,JPAS,Excluded: overlapping cohort,JPAS
+PMID:31086833,Chen,2019,Taiwan NHIRD PA,Included: narrative synthesis only,ESRD vs EH (Taiwan NHI)
+PMID:30805569,Yoshioka,2019,Gunma Univ,Included: narrative synthesis only,medians only
+PMID:30384394,Onohara,2019,Tokyo Women's Medical University,Included: quantitative synthesis,early ADX
+PMID:30099522,Takeda,2018,JPAS,Excluded: overlapping cohort,JPAS
+PMID:29987110,Hundemer,2018,Mass General Brigham/US (Hundemer),Included: narrative synthesis only,incident CKD HR vs EH
+PMID:29779118,Kim,2018,"Busan/Ulsan university hospitals, Korea",Included: quantitative synthesis,incident CKD
+PMID:29709927,Nakano,2018,Tokyo Medical and Dental Univ,Included: narrative synthesis only,eplerenone dGFR in figures only
+PMID:29129366,Shariq,2018,"Mayo Clinic, USA",Included: quantitative synthesis,hyperkalaemia
+PMID:28540931,Wada,2017,Japanese multicentre collaborative study (Sapporo-led),Included: quantitative synthesis,hyperkalaemia (counts from full text)
+PMID:28458337,Park,2017,"Seoul National University Hospital, Korea",Included: quantitative synthesis,SNUH: MRA arm and within-study comparison only
+PMID:28401356,Utsumi,2017,Toho Univ Sakura,Included: narrative synthesis only,Chiba; nomogram; no paired change data
+PMID:27179655,Adolf,2016,"German Conn's Registry (Munich, Berlin and others)",Included: quantitative synthesis,German Conn's Registry; long-term ADX and MRA (medians converted)
+PMID:27659389,Kramers,2017,"Radboud University Medical Center, Nijmegen",Included: quantitative synthesis,arm-level early ADX and MRA
+PMID:27399066,Kim,2016,"Samsung Medical Center, Korea (inferred from affiliation)",Included: quantitative synthesis,
+PMID:26865201,Iwakura,2016,Tohoku,Excluded: overlapping cohort,Tohoku; overlaps Iwakura 2014
+PMID:26606875,Karashima,2016,"Kanazawa University Hospital, Japan",Included: quantitative synthesis,long-term MRA (spironolactone and eplerenone combined)
+PMID:26296835,Kaga,2015,"Chiba University Hospital, Japan",Included: quantitative synthesis,Chiba; long-term ADX (subgroups combined)
+PMID:25766046,Park,2015,"Seoul National University Hospital, Korea",Included: quantitative synthesis,hyperkalaemia
+PMID:24821606,Tanase-Nakao,2014,"Kyoto Medical Center, Japan",Included: quantitative synthesis,incident CKD
+PMID:24285678,Iwakura,2014,"Tohoku University Hospital, Sendai",Included: quantitative synthesis,Tohoku; early and long-term ADX and MRA (SEM converted)
+PMID:23727469,Chiang,2013,"Tri-Service General Hospital, Taiwan",Included: quantitative synthesis,hyperkalaemia; eGFR timing not defined
+PMID:23314743,Amar,2013,ASI (LCI699) vs eplerenone,Included: narrative synthesis only,ASI (LCI699) vs eplerenone; potassium only; n=14
+PMID:23190329,Utsumi,2013,"Chiba University, Japan",Included: quantitative synthesis,incident CKD
+PMID:23033260,Fourkiotis,2013,German Conn's Registry,Excluded: overlapping cohort,German Conn's Registry; overlaps Adolf 2016
+PMID:22893716,Fischer,2012,Munich and Berlin (German Conn's Registry centres),Included: quantitative synthesis,hyperkalaemia
+PMID:21738054,Wu,2011,NTUH/TAIPAI,Excluded: overlapping cohort,NTUH/TAIPAI
+PMID:21345337,Wu,2011,NTUH/TAIPAI,Excluded: overlapping cohort,NTUH/TAIPAI
+PMID:21068764,Pimenta,2011,"University of Alabama at Birmingham, USA",Included: quantitative synthesis,long-term ADX (measured creatinine clearance)
+PMID:19398869,Chiou,2009,"Chang Gung Memorial Hospital-Kaohsiung, Taiwan",Included: quantitative synthesis,
+PMID:19141581,Sechi,2009,Udine,Excluded: overlapping cohort,Udine; overlaps Sechi 2006
+PMID:19116235,Reincke,2009,German Conn Registry (Munich/Berlin),Included: narrative synthesis only,German Conn's Registry; no dispersion for change
+PMID:18312153,Karagiannis,2008,spironolactone vs eplerenone,Included: narrative synthesis only,spironolactone vs eplerenone; creatinine and hyperkalaemia only
+PMID:17699488,Catena,2007,Udine,Excluded: overlapping cohort,Udine; overlaps Sechi 2006 (UBC access abstract-only)
+PMID:17563567,Novello,2007,Udine,Excluded: overlapping cohort,Udine
+PMID:16772627,Sechi,2006,"University of Udine, Italy",Included: quantitative synthesis,Udine; early ADX and MRA (measured creatinine clearance)
+PMID:15800124,Ribstein,2005,"Hopital Lapeyronie, Montpellier",Included: quantitative synthesis,early ADX and spironolactone (measured GFR; SEM)
+EPMC:PMC:PMC12545722,,2025,SPARK trial (NCT04605549),Included: narrative synthesis only,ASI-in-PA (SPARK); potassium/hyperkalaemia only; no eGFR reported
+EMB:2048362314,Burhan S.,2026,Burhan 2026 (Istanbul),Included: narrative synthesis only,Burhan 2026 (Istanbul); medians only; full text (OA)
+EMB:2047977318,Chauhan K.,2026,Chauhan 2026 conference abstract,Included: narrative synthesis only,Chauhan 2026 conference abstract; medians
+EMB:2046481605,Bagordo D.,2026,"Bagordo 2026 conference abstract (2019+, no full paper)",Included: sensitivity analysis only,"Bagordo 2026 conference abstract (2019+, no full paper); measured CrCl; sensitivity only"
+EMB:2044929257,Hayashida M.,2026,"Toranomon, Shimane and Saitama (Japan)",Included: quantitative synthesis,Hayashida 2026 Adv Urol; full text (OA) via browser; early ADX
+EMB:2044546313,Herrera I.G.,2022,Herrera 2022 conference abstract,Included: narrative synthesis only,Herrera 2022 conference abstract; albuminuria medians
+EMB:644389506,Kidoguchi S.,2024,Kidoguchi 2024 abstract,Excluded: overlapping cohort,Kidoguchi 2024 abstract; overlaps Kidoguchi 2026
+EMB:641881583,Concistre A.,2023,Concistre 2023 conference abstract,Included: narrative synthesis only,Concistre 2023 conference abstract; unclear reporting
+EMB:642708144,Rolak S.,2023,Rolak 2023 conference abstract,Included: narrative synthesis only,Rolak 2023 conference abstract; >=10-point decline proportions
+EMB:642707931,Tsurutani Y.,2023,Tsurutani 2023 abstract,Excluded: overlapping cohort,Tsurutani 2023 abstract; overlaps Katsuragawa 2023
+EMB:2020755841,Turgut S.,2022,Istanbul Training and Research Hospital,Included: quantitative synthesis,Turgut 2022 Med J Bakirkoy; full text (OA); early ADX and MRA
+EMB:642299268,Tomiie Y.,2022,Tomiie 2022 abstract,Excluded: overlapping cohort,Tomiie 2022 abstract; overlaps Tomiie 2025
+EMB:639546769,Cohen D.L.,2022,Cohen 2022 abstract,Excluded: overlapping cohort,Cohen 2022 abstract; overlaps Cohen 2023
+EMB:2010039854,Ren X.,2020,Ren 2020 Chin J Urol,Included: sensitivity analysis only,Ren 2020 Chin J Urol; Chinese full text not obtainable; abstract data used in sensitivity only
+EMB:632059628,Lu Y.-C.,2020,Lu 2020 abstract,Excluded: overlapping cohort,Lu 2020 abstract; NTUH/TAIPAI
+EMB:632059520,Utsumi T.,2020,Utsumi 2020 abstract,Excluded: overlapping cohort,Utsumi 2020 abstract; Chiba
+EMB:633422513,Kobayashi Y.,2020,Kobayashi 2020 NDT abstract,Excluded: overlapping cohort,Kobayashi 2020 NDT abstract; JPAS
+EMB:633701514,Wachtel H.,2020,Wachtel 2020 abstract,Excluded: overlapping cohort,Wachtel 2020 abstract; overlaps Cohen 2023
+EMB:632059728,Moriyama S.,2020,Moriyama 2020 conference abstract,Included: narrative synthesis only,Moriyama 2020 conference abstract; % change only
+EMB:631305252,Lee J.Y.,2019,Lee 2019 conference abstract,Included: narrative synthesis only,Lee 2019 conference abstract; post-ADX CKD 34/109 (baseline CKD not excluded)
+EMB:2001680447,Ujike T.,2019,Ujike 2019 conference abstract,Included: sensitivity analysis only,Ujike 2019 conference abstract; long-term ADX; sensitivity only

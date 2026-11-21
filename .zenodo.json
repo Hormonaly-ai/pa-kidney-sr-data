@@ -1,0 +1,42 @@
+{
+ "upload_type": "dataset",
+ "title": "Kidney function after treatment of primary aldosteronism: systematic review and meta-analysis – extraction data and analysis code",
+ "creators": [
+  {
+   "name": "Carling, Tobias",
+   "affiliation": "Carling Adrenal Center, Tampa, FL, USA",
+   "orcid": "0000-0002-1308-187X"
+  },
+  {
+   "name": "Faucz, Fabio R.",
+   "affiliation": "Hospital for Endocrine Surgery Research Center, HCA Florida Healthcare, HCA Healthcare Research Institute, Tampa, FL, USA"
+  },
+  {
+   "name": "Stratakis, Constantine A.",
+   "affiliation": "Hospital for Endocrine Surgery Research Center, HCA Florida Healthcare, HCA Healthcare Research Institute, Tampa, FL, USA"
+  },
+  {
+   "name": "Hannah-Shmouni, Fady",
+   "affiliation": "Hormonaly Inc.",
+   "orcid": "0000-0001-6829-6205"
+  }
+ ],
+ "description": "<p>Data and code supporting the manuscript \"Kidney Function After Targeted Treatment of Primary Aldosteronism: Hyperfiltration Unmasking, Kidney Outcomes and Aldosterone Synthase Inhibition — a systematic review and meta-analysis\" (under review).</p><p>Files: extraction.csv (extracted data with the source location of every value); cohort_map.csv (one-report-per-cohort map); screening_log.csv (3257 records with decision and reason); results.json (all pooled estimates); grade_sof.csv (GRADE summary of findings); rob_robins_i.csv (ROBINS-I risk-of-bias judgements); pa-kidney-sr_code.zip (Python search, screening, analysis, figure and audit code, MIT licence for code). No individual participant data were used.</p>",
+ "access_right": "open",
+ "license": "cc-by-4.0",
+ "keywords": [
+  "primary aldosteronism",
+  "adrenalectomy",
+  "mineralocorticoid receptor antagonist",
+  "aldosterone synthase inhibitor",
+  "eGFR",
+  "kidney function",
+  "chronic kidney disease",
+  "hyperkalaemia",
+  "systematic review",
+  "meta-analysis"
+ ],
+ "version": "2.1",
+ "language": "eng",
+ "notes": "Code in pa-kidney-sr_code.zip is offered under the MIT licence; data files under CC-BY-4.0. PROSPERO registration pending."
+}

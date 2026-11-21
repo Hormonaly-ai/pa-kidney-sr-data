@@ -1,0 +1,43 @@
+study,design,tool,confounding,selection_of_participants,classification_of_interventions,deviations_from_intended_interventions,missing_data,measurement_of_outcome,selection_of_reported_result,overall,rationale
+Santingamkun 2026,single-arm before-after,ROBINS-I (counterfactual: no change),Serious,Moderate,Low,Moderate,Moderate,Low,Moderate,Serious,No control group; antihypertensive co-interventions not accounted for; eGFR from routine creatinine
+Tomiie 2025,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Moderate,Serious,Small single-centre surgical series; complete serial data reported
+Kobayashi 2020 (JPAS/JRAS),registry comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Treatment allocated by subtype (confounding by indication) for between-arm contrast; complete-case 6-month data
+Kim 2016,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Moderate,Serious,Last eGFR within 6 months used; timing variable
+Goi 2026,single-arm before-after (two strata),ROBINS-I,Serious,Moderate,Low,Moderate,Serious,Low,Low,Serious,Fewer patients with short-term follow-up eGFR than at baseline (240/355); medians converted to means
+Ribstein 2005,single-arm prospective,ROBINS-I,Serious,Low,Low,Low,Low,Low,Moderate,Serious,Measured GFR (low measurement bias) but uncontrolled design; full text via UBC
+Ma 2024,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Uncontrolled; age-stratified data recombined
+Fujimoto 2023,single-arm before-after (esaxerenone),ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Mixed new and switched MRA users; short follow-up
+Xu 2023,comparative (subtype-defined arms),ROBINS-I,Critical,Moderate,Low,Moderate,Moderate,Low,Low,Critical for between-arm contrast; Serious for within-arm,Arms defined by subtype (APA vs IHA) - comparison fully confounded by subtype
+Liao 2020 (TAIPAI),single-arm registry,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Patients with eGFR <45 excluded; prospective registry
+Yang 2021,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Patients with <3 months follow-up excluded; 229/263 with paired data
+Yazidi 2026,comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Serious,Low,Low,Serious,69/103 with paired eGFR; small ADX arm
+Wu 2023 (TAIPAI),matched comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Low,Serious,Matched design but treatment follows lateralisation; MRA arms used
+Park 2017,comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Different follow-up durations by arm; arm n derived from percentages
+Chiou 2009,single-arm before-after,ROBINS-I,Serious,Serious,Low,Moderate,Serious,Low,Moderate,Serious,35 of 52 with long-term data; variable follow-up 1-175 months
+Cohen 2023,comparative (adjusted),ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,"Adjusted for age, sex, race, CVD, diabetes, eGFR; residual confounding by indication"
+Fernandez-Argueso 2021,case-control (PA vs EH),ROBINS-I,Serious,Moderate,Moderate,Moderate,Moderate,Low,Moderate,Serious,"Matched on age, sex, BP; PA arm mixed treatments; preprint data"
+Hyperkalaemia studies (Shariq 2018; Park 2015; Chiang 2013; Fischer 2012; Voss 2023; Wada 2017; Zhang 2022),single-arm incidence,ROBINS-I (adapted),Not applicable,Moderate,Low,Moderate,Moderate,Serious,Moderate,Serious,Heterogeneous hyperkalaemia thresholds (>=5.0 to >5.5 mmol/L) and ascertainment windows; two event counts derived from percentages
+Incident CKD studies (Kim 2016; Tanase-Nakao 2014; Utsumi 2013),single-arm incidence,ROBINS-I (adapted),Not applicable,Moderate,Low,Moderate,Moderate,Moderate,Moderate,Serious,CKD defined by single post-operative eGFR in some studies; timing varies
+Dexfadrostat phase 2 (Mulatero 2024),randomised dose-ranging without placebo,RoB 2 (potassium outcome),Some concerns (randomisation adequate; no placebo arm),,,,,,,Some concerns,Kidney function not reported as an outcome
+SPARK (baxdrostat) abstract,open-label single-arm,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Moderate,Serious,Serious,Conference abstract; full NEJM report not accessible
+Kramers 2017 (arms),comparative (ADX or MRA),ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,"Arm-level 6-month data from full text (67 ADX, 56 MRA of 134)"
+Voss 2023,comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Moderate,Serious,Last value at 3 or 6 months; subtype-defined arms
+Nakano 2023,comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Moderate,Serious,Reported by post-treatment CKD status; subgroups recombined
+Iwakura 2014,prospective comparative,ROBINS-I,Serious,Low,Low,Moderate,Moderate,Low,Low,Serious,Prospective; SEM rounded to integers (SD derived)
+Onohara 2019,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Low,Serious,Complete 1-month data
+Queiroz 2024,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Serious,Low,Moderate,Serious,Per-timepoint n not reported; SE converted
+Hayashida 2026,comparative (PA vs non-functioning),ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Multicentre; within-PA change used
+Turgut 2022,comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Moderate,Serious,Small single-centre; subtype-defined arms
+Sechi 2006,prospective cohort,ROBINS-I,Serious,Low,Low,Low,Low,Low,Low,Serious,Measured creatinine clearance; prospective with EH controls; small MRA adenoma subgroup
+Araujo-Castro 2024 (SPAIN-ALDO),multicentre registry,ROBINS-I,Serious,Moderate,Low,Moderate,Serious,Moderate,Low,Serious,n with paired eGFR not reported; variable follow-up
+Matsuda 2025,prospective single-arm,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Low,Serious,Mixed esaxerenone/spironolactone; ADX candidates measured before surgery
+Sheu 2023,prospective single-arm,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Low,Low,Serious,Spironolactone protocol; 6-month data complete
+Li 2026 (finerenone),prospective single-arm trial,ROBINS-I,Serious,Moderate,Low,Low,Low,Low,Low,Serious,Per-protocol 55 of 57; change dispersion read as SE
+Kaga 2015,single-arm before-after,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Moderate,Serious,Reported by dyslipidaemia; recombined
+Adolf 2016,registry comparative,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Medians converted; outcome secondary to lipid analysis
+Sconfienza 2026,retrospective cohort,ROBINS-I,Serious,Moderate,Low,Moderate,Moderate,Low,Low,Serious,Dose groups recombined; follow-up IQR 4-29 months
+Karashima 2016,prospective comparative (two MRAs),ROBINS-I,Serious,Low,Low,Low,Low,Low,Low,Serious,Both arms MRA; combined
+Pimenta 2011,single-arm prospective,ROBINS-I,Serious,Moderate,Low,Moderate,Low,Moderate,Moderate,Serious,Crude creatinine clearance; follow-up 5-45 months
+Hu 2025,pilot randomised trial,RoB 2,Some concerns (open-label),,,,,,,Some concerns,Medians with 95% CI per arm; difference in means reported
+Kim 2018; Yoon 2021 (incident CKD),single-arm incidence,ROBINS-I (adapted),Not applicable,Moderate,Low,Moderate,Moderate,Moderate,Moderate,Serious,CKD at 6 months by single eGFR; Yoon denominator derived
+SPAIN-ALDO (hyperkalaemia),registry incidence,ROBINS-I (adapted),Not applicable,Moderate,Low,Moderate,Moderate,Serious,Moderate,Serious,Definition not stated in text
