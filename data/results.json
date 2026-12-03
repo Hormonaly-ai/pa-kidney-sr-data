@@ -6312,6 +6312,301 @@
    }
   ]
  },
+ "long_MRA_posthoc_excl_Sconfienza2026": {
+  "k": 7,
+  "est": -10.343205957648305,
+  "lo": -12.81802194646151,
+  "hi": -7.868389968835101,
+  "se": 1.011403818104509,
+  "p": 5.096583447692063e-05,
+  "tau2": 2.8815686140672403,
+  "I2": 45.49820404330664,
+  "Q": 11.008811534885101,
+  "Qp": 0.08810448268290835,
+  "pi_lo": -15.422630326509884,
+  "pi_hi": -5.263781588786726,
+  "method": "REML+HK",
+  "studies": [
+   {
+    "label": "Wu 2023 (TAIPAI)",
+    "n": 208,
+    "m": -10.299999999999999,
+    "sd": 24.948964332333286,
+    "se": 1.7298994263451897,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "36789834"
+   },
+   {
+    "label": "Yazidi 2026",
+    "n": 46,
+    "m": -13.799999999999997,
+    "sd": 19.76891499298836,
+    "se": 2.9147674976260785,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "not stated in extracted text",
+    "pmid": "41841272"
+   },
+   {
+    "label": "Park 2017",
+    "n": 63,
+    "m": -8.100000000000009,
+    "sd": 22.372527796384563,
+    "se": 2.818673559481593,
+    "how": "SD of change imputed (r=0.5)",
+    "months": null,
+    "eq": "not stated in extracted text",
+    "pmid": "28458337"
+   },
+   {
+    "label": "Iwakura 2014",
+    "n": 111,
+    "m": -10,
+    "sd": 21.071307505705477,
+    "se": 2.0,
+    "how": "SD from SEM x sqrt(n); SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "Japanese equation",
+    "pmid": "24285678"
+   },
+   {
+    "label": "Adolf 2016",
+    "n": 71,
+    "m": -9.033333333333346,
+    "sd": 24.370370370370374,
+    "se": 2.8922308558946503,
+    "how": "Wan 2014 median/IQR conversion; SD of change imputed (r=0.5)",
+    "months": 12,
+    "eq": "CKD-EPI",
+    "pmid": "27179655"
+   },
+   {
+    "label": "Araujo-Castro 2024 (SPAIN-ALDO)",
+    "n": 459,
+    "m": -12.5,
+    "sd": 17.33,
+    "se": 0.8088951285401803,
+    "how": "reported SD of change",
+    "months": 29.2,
+    "eq": "CKD-EPI (as reported)",
+    "pmid": "39051487"
+   },
+   {
+    "label": "Karashima 2016",
+    "n": 54,
+    "m": -5.5,
+    "sd": 18.30737556287083,
+    "se": 2.4913182588073064,
+    "how": "SD of change imputed (r=0.5)",
+    "months": 12.5,
+    "eq": "Japanese equation",
+    "pmid": "26606875"
+   }
+  ],
+  "note": "post hoc; excludes Sconfienza 2026 (median follow-up 12 months, IQR 4-29)"
+ },
+ "hyperK_ADX_persistence_descriptive": {
+  "studies": [
+   {
+    "label": "Park 2015",
+    "pmid": "25766046",
+    "ev": 9,
+    "n": 124,
+    "p": 0.07258064516129033,
+    "definition": "persistent >3 months (7.3%); results text"
+   },
+   {
+    "label": "Chiang 2013",
+    "pmid": "23727469",
+    "ev": 3,
+    "n": 55,
+    "p": 0.05454545454545454,
+    "definition": "persistent >9 months needing fludrocortisone; Table 3"
+   },
+   {
+    "label": "Fischer 2012",
+    "pmid": "22893716",
+    "ev": 6,
+    "n": 110,
+    "p": 0.05454545454545454,
+    "definition": "prolonged hypoaldosteronism with hyperkalaemia, fludrocortisone 11-46 months; results"
+   },
+   {
+    "label": "Wada 2017",
+    "pmid": "28540931",
+    "ev": 3,
+    "n": 142,
+    "p": 0.02112676056338028,
+    "definition": "persistent (hyperkalaemia at multiple visits), surgical group; results"
+   },
+   {
+    "label": "Shariq 2018",
+    "pmid": "29129366",
+    "ev": 4,
+    "n": 192,
+    "p": 0.020833333333333332,
+    "definition": "needed mineralocorticoid replacement (>1 month); results"
+   }
+  ],
+  "ev": 25,
+  "n": 623,
+  "p": 0.04012841091492777,
+  "note": "descriptive, not pooled"
+ },
+ "hyperK_MRA_AE_descriptive": {
+  "studies": [
+   {
+    "label": "Wada 2017",
+    "pmid": "28540931",
+    "ev": 9,
+    "n": 234,
+    "p": 0.038461538461538464,
+    "definition": "MRA arm; results"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "pmid": "41521906",
+    "ev": 12,
+    "n": 394,
+    "p": 0.030456852791878174,
+    "definition": "spironolactone adverse events; Table 3"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "pmid": "PMC9873463",
+    "ev": 2,
+    "n": 87,
+    "p": 0.022988505747126436,
+    "definition": "esaxerenone; K >5.0 mEq/L, transient; discussion"
+   },
+   {
+    "label": "Hu 2025 (spironolactone arm)",
+    "pmid": "39804908",
+    "ev": 1,
+    "n": 29,
+    "p": 0.034482758620689655,
+    "definition": "adverse events; results"
+   },
+   {
+    "label": "Hu 2025 (finerenone arm)",
+    "pmid": "39804908",
+    "ev": 0,
+    "n": 30,
+    "p": 0.0,
+    "definition": "adverse events; results"
+   },
+   {
+    "label": "Li 2026",
+    "pmid": "41568520",
+    "ev": 0,
+    "n": 55,
+    "p": 0.0,
+    "definition": "finerenone; no hyperkalaemia; results"
+   }
+  ],
+  "k_studies": 5,
+  "range_p": [
+   0.0,
+   0.038461538461538464
+  ],
+  "note": "reported only as adverse events; descriptive, not pooled"
+ },
+ "hyperK_MRA_AE_or_coded_descriptive": {
+  "studies": [
+   {
+    "label": "Wada 2017",
+    "pmid": "28540931",
+    "ev": 9,
+    "n": 234,
+    "p": 0.038461538461538464,
+    "definition": "MRA arm; results"
+   },
+   {
+    "label": "Sconfienza 2026",
+    "pmid": "41521906",
+    "ev": 12,
+    "n": 394,
+    "p": 0.030456852791878174,
+    "definition": "spironolactone adverse events; Table 3"
+   },
+   {
+    "label": "Fujimoto 2023",
+    "pmid": "PMC9873463",
+    "ev": 2,
+    "n": 87,
+    "p": 0.022988505747126436,
+    "definition": "esaxerenone; K >5.0 mEq/L, transient; discussion"
+   },
+   {
+    "label": "Hu 2025 (spironolactone arm)",
+    "pmid": "39804908",
+    "ev": 1,
+    "n": 29,
+    "p": 0.034482758620689655,
+    "definition": "adverse events; results"
+   },
+   {
+    "label": "Hu 2025 (finerenone arm)",
+    "pmid": "39804908",
+    "ev": 0,
+    "n": 30,
+    "p": 0.0,
+    "definition": "adverse events; results"
+   },
+   {
+    "label": "Li 2026",
+    "pmid": "41568520",
+    "ev": 0,
+    "n": 55,
+    "p": 0.0,
+    "definition": "finerenone; no hyperkalaemia; results"
+   },
+   {
+    "label": "Hishida 2026 (low renin <0.5)",
+    "pmid": "43118073",
+    "ev": 28,
+    "n": 542,
+    "p": 0.05166051660516605,
+    "definition": "ICD-10 E87.5 within 1 year of MRA start; suppl. table S3 (unmatched)"
+   },
+   {
+    "label": "Hishida 2026 (renin 0.5 to <1.0)",
+    "pmid": "43118073",
+    "ev": 22,
+    "n": 354,
+    "p": 0.062146892655367235,
+    "definition": "ICD-10 E87.5 within 1 year; suppl. table S3"
+   },
+   {
+    "label": "Hishida 2026 (renin 1.0 to <3.0)",
+    "pmid": "43118073",
+    "ev": 22,
+    "n": 358,
+    "p": 0.061452513966480445,
+    "definition": "ICD-10 E87.5 within 1 year; suppl. table S3"
+   },
+   {
+    "label": "Hishida 2026 (high renin >=3.0)",
+    "pmid": "43118073",
+    "ev": 18,
+    "n": 263,
+    "p": 0.06844106463878327,
+    "definition": "ICD-10 E87.5 within 1 year; suppl. table S3"
+   }
+  ],
+  "k_studies": 6,
+  "range_p": [
+   0.0,
+   0.06844106463878327
+  ],
+  "hishida_range_p": [
+   0.05166051660516605,
+   0.06844106463878327
+  ],
+  "note": "adverse events (five studies) or coded diagnosis (Hishida 2026, four overlapping renin groups, not summed); descriptive, not pooled; added v7.1"
+ },
  "meta": {
   "r_default": 0.5,
   "software": "Python 3.12.16, numpy 2.5.5; code/meta.py (validated against metafor dat.bcg REML: est -0.7145, tau2 0.3133)"

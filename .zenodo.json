@@ -17,11 +17,11 @@
   },
   {
    "name": "Hannah-Shmouni, Fady",
-   "affiliation": "Hormonaly Inc.",
+   "affiliation": "Hormonaly Inc.; Division of Endocrinology, University of British Columbia",
    "orcid": "0000-0001-6829-6205"
   }
  ],
- "description": "<p>Data and code supporting the manuscript \"Kidney Function After Targeted Treatment of Primary Aldosteronism: Hyperfiltration Unmasking, Kidney Outcomes and Aldosterone Synthase Inhibition — a systematic review and meta-analysis\" (under review).</p><p>Files: extraction.csv (extracted data with the source location of every value); cohort_map.csv (one-report-per-cohort map); screening_log.csv (3257 records with decision and reason); results.json (all pooled estimates); grade_sof.csv (GRADE summary of findings); rob_robins_i.csv (ROBINS-I risk-of-bias judgements); pa-kidney-sr_code.zip (Python search, screening, analysis, figure and audit code, MIT licence for code). No individual participant data were used.</p>",
+ "description": "<p>Data and code supporting the manuscript \"Kidney Function After Targeted Treatment of Primary Aldosteronism: Hyperfiltration Unmasking, Kidney Outcomes and Aldosterone Synthase Inhibition — a systematic review and meta-analysis\" (under review). PROSPERO CRD420261579920.</p><p>Files: extraction.csv (extracted data with the source location of every value); cohort_map.csv (one-report-per-cohort map); screening_log.csv (3260 records with decision and reason); results.json (all pooled estimates); grade_sof.csv (GRADE summary of findings); rob_robins_i.csv (ROBINS-I risk-of-bias judgements); prisma_counts.json (PRISMA 2020 flow counts); pa-kidney-sr_code_v3.1.zip (Python search, screening, analysis, figure and audit code with the extraction input needed to re-run the analysis, MIT licence for code). No individual participant data were used.</p><p>Version 3 (December 2026): adds a post hoc sensitivity analysis excluding Sconfienza 2026 from the long-term MRA pool, descriptive hyperkalaemia data, corrected figure labels, and the extraction input file; all version 2.1 results are reproduced exactly.</p><p>Version 3.1 (December 2026): adds the 2 December 2026 update search of PubMed, Europe PMC and ClinicalTrials.gov (3 new records screened; Hishida 2026, Eur J Endocrinol, added to the narrative synthesis), the descriptive results key hyperK_MRA_AE_or_coded_descriptive (hyperkalaemia with MRAs 0–6.8% across six studies), and updated PRISMA counts (3260 screened; 91 included). No pooled estimate changed; all version 3 results are reproduced exactly.</p>",
  "access_right": "open",
  "license": "cc-by-4.0",
  "keywords": [
@@ -36,7 +36,7 @@
   "systematic review",
   "meta-analysis"
  ],
- "version": "2.1",
+ "version": "3.1",
  "language": "eng",
- "notes": "Code in pa-kidney-sr_code.zip is offered under the MIT licence; data files under CC-BY-4.0. PROSPERO registration pending."
+ "notes": "Code in pa-kidney-sr_code_v3.1.zip is offered under the MIT licence; data files under CC-BY-4.0. PROSPERO CRD420261579920."
 }
